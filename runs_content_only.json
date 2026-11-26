@@ -1,0 +1,722 @@
+{
+ "Q01": [
+  {
+   "rank": 1,
+   "id": "CR-049",
+   "score": 8.9546,
+   "grade": 2,
+   "title": "Is there an association between external workload and lower-back injuries in cricket fast bowlers? A systematic review"
+  },
+  {
+   "rank": 2,
+   "id": "CR-043",
+   "score": 8.7178,
+   "grade": 2,
+   "title": "Intrinsic variables associated with low back pain and lumbar spine injury in fast bowlers in cricket: a systematic review"
+  },
+  {
+   "rank": 3,
+   "id": "CR-072",
+   "score": 8.305,
+   "grade": 2,
+   "title": "Lumbar Stress Fractures in Cricket Players"
+  },
+  {
+   "rank": 4,
+   "id": "CR-041",
+   "score": 8.2891,
+   "grade": 2,
+   "title": "Risk Factors and Successful Interventions for Cricket-Related Low Back Pain: An Updated Systematic Review"
+  },
+  {
+   "rank": 5,
+   "id": "CR-075",
+   "score": 7.7676,
+   "grade": 1,
+   "title": "Cricket Australia Injury Report 2014"
+  },
+  {
+   "rank": 6,
+   "id": "CR-039",
+   "score": 7.7201,
+   "grade": 1,
+   "title": "Injuries in Cricket: A Review"
+  },
+  {
+   "rank": 7,
+   "id": "CR-058",
+   "score": 7.7149,
+   "grade": 2,
+   "title": "Back injuries and the fast bowler in cricket"
+  },
+  {
+   "rank": 8,
+   "id": "CR-028",
+   "score": 7.5194,
+   "grade": 0,
+   "title": "Incidence and prevalence of elite male cricket injuries using updated consensus definitions"
+  },
+  {
+   "rank": 9,
+   "id": "CR-044",
+   "score": 7.4645,
+   "grade": 1,
+   "title": "Management of lumbar bone stress injury in cricket fast bowlers and other athletes"
+  },
+  {
+   "rank": 10,
+   "id": "CR-033",
+   "score": 7.4403,
+   "grade": 0,
+   "title": "Pace bowlers in cricket with history of lumbar stress fracture have increased risk of lower limb muscle strains, particularly calf strains"
+  }
+ ],
+ "Q02": [
+  {
+   "rank": 1,
+   "id": "TN-065",
+   "score": 6.5301,
+   "grade": 2,
+   "title": "Tennis elbow"
+  },
+  {
+   "rank": 2,
+   "id": "TN-069",
+   "score": 6.3662,
+   "grade": 2,
+   "title": "Tennis Elbow (Lateral Epicondylitis)"
+  },
+  {
+   "rank": 3,
+   "id": "TN-064",
+   "score": 6.1725,
+   "grade": 2,
+   "title": "Tennis elbow"
+  },
+  {
+   "rank": 4,
+   "id": "TN-037",
+   "score": 6.1301,
+   "grade": 1,
+   "title": "A Review of Physiotherapy Techniques Used in the Treatment of Tennis Elbow"
+  },
+  {
+   "rank": 5,
+   "id": "TN-074",
+   "score": 6.1011,
+   "grade": 2,
+   "title": "Lateral Epicondylitis"
+  },
+  {
+   "rank": 6,
+   "id": "TN-072",
+   "score": 6.0302,
+   "grade": 2,
+   "title": "Biomechanics of Lateral Epicondylitis"
+  },
+  {
+   "rank": 7,
+   "id": "TN-071",
+   "score": 6.0071,
+   "grade": 1,
+   "title": "Assessment of Tennis Elbow"
+  },
+  {
+   "rank": 8,
+   "id": "TN-031",
+   "score": 5.8156,
+   "grade": 2,
+   "title": "Has Modern Tennis Changed the Mechanical Environment of the Elbow? A Narrative Review and the Cumulative Elbow Load Model"
+  },
+  {
+   "rank": 9,
+   "id": "TN-063",
+   "score": 5.623,
+   "grade": 0,
+   "title": "Mount Sinai Health Beat: Kid Injuries"
+  },
+  {
+   "rank": 10,
+   "id": "TN-067",
+   "score": 5.4854,
+   "grade": 1,
+   "title": "Tennis Fact Sheet (Smartplay)"
+  }
+ ],
+ "Q03": [
+  {
+   "rank": 1,
+   "id": "CR-006",
+   "score": 5.2354,
+   "grade": 2,
+   "title": "Shoulder pain in amateur fast bowlers: A case example illustrating opportunities to embed prevention in undergraduate physiotherapy education"
+  },
+  {
+   "rank": 2,
+   "id": "CR-039",
+   "score": 5.206,
+   "grade": 1,
+   "title": "Injuries in Cricket: A Review"
+  },
+  {
+   "rank": 3,
+   "id": "CR-045",
+   "score": 5.1215,
+   "grade": 2,
+   "title": "Shoulder Injuries in Modern Cricket: Should an Increase Be Anticipated?"
+  },
+  {
+   "rank": 4,
+   "id": "CR-056",
+   "score": 4.8668,
+   "grade": 1,
+   "title": "Which Extrinsic and Intrinsic Factors are Associated with Non-Contact Injuries in Adult Cricket Fast Bowlers?"
+  },
+  {
+   "rank": 5,
+   "id": "CR-052",
+   "score": 4.8432,
+   "grade": 1,
+   "title": "Injury Prevention Strategies for Adolescent Cricket Pace Bowlers"
+  },
+  {
+   "rank": 6,
+   "id": "CR-021",
+   "score": 4.5582,
+   "grade": 0,
+   "title": "Modifying bowling kinematics in cricket pace bowlers with exercise-based injury prevention: A cluster-randomised controlled trial"
+  },
+  {
+   "rank": 7,
+   "id": "CR-019",
+   "score": 4.5126,
+   "grade": 1,
+   "title": "Exercise-based injury prevention for community-level adolescent cricket pace bowlers: A cluster-randomised controlled trial"
+  },
+  {
+   "rank": 8,
+   "id": "CR-070",
+   "score": 4.4139,
+   "grade": 1,
+   "title": "Cricket – preventing injury"
+  },
+  {
+   "rank": 9,
+   "id": "CR-047",
+   "score": 4.3369,
+   "grade": 1,
+   "title": "Prevalence and incidence of injuries among female cricket players: a systematic review and meta-analysis"
+  },
+  {
+   "rank": 10,
+   "id": "CR-069",
+   "score": 4.1615,
+   "grade": 1,
+   "title": "Cricket Fact Sheet (Smartplay)"
+  }
+ ],
+ "Q04": [
+  {
+   "rank": 1,
+   "id": "TN-036",
+   "score": 7.5279,
+   "grade": 2,
+   "title": "Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review"
+  },
+  {
+   "rank": 2,
+   "id": "TN-035",
+   "score": 7.3229,
+   "grade": 1,
+   "title": "Injury Risk Factors of the Tennis Serve: A Systematic Review and Meta-Analysis"
+  },
+  {
+   "rank": 3,
+   "id": "TN-016",
+   "score": 7.1034,
+   "grade": 0,
+   "title": "Acute Tennis Injuries in the Recreational Tennis Player"
+  },
+  {
+   "rank": 4,
+   "id": "TN-032",
+   "score": 6.4246,
+   "grade": 1,
+   "title": "Tennis Serve Biomechanics, Joint Load Mechanics and Overuse Injuries: A Narrative Review"
+  },
+  {
+   "rank": 5,
+   "id": "TN-009",
+   "score": 6.1864,
+   "grade": 0,
+   "title": "Musculoskeletal Injuries and Illness in Professional British Tennis Players: An Injury Surveillance Study"
+  },
+  {
+   "rank": 6,
+   "id": "TN-030",
+   "score": 5.9387,
+   "grade": 2,
+   "title": "Early Sport Specialization and Intense Training in Junior Tennis Players: A Sport-Specific Review"
+  },
+  {
+   "rank": 7,
+   "id": "TN-027",
+   "score": 5.936,
+   "grade": 0,
+   "title": "The incidence and distribution of stress fractures in elite tennis players"
+  },
+  {
+   "rank": 8,
+   "id": "CR-063",
+   "score": 5.8409,
+   "grade": 0,
+   "title": "Australian Cricket Junior Bowling Guidelines"
+  },
+  {
+   "rank": 9,
+   "id": "CR-068",
+   "score": 5.7074,
+   "grade": 0,
+   "title": "Junior Pace Bowling Workload Guidelines"
+  },
+  {
+   "rank": 10,
+   "id": "TN-022",
+   "score": 5.6603,
+   "grade": 2,
+   "title": "Injury risk factors in junior tennis players: a prospective 2-year study"
+  }
+ ],
+ "Q05": [
+  {
+   "rank": 1,
+   "id": "CR-018",
+   "score": 5.7759,
+   "grade": 2,
+   "title": "The uptake of the Nordic hamstring exercise programme as an injury prevention strategy in professional cricket in the United Kingdom and barriers to implementation"
+  },
+  {
+   "rank": 2,
+   "id": "CR-013",
+   "score": 5.3534,
+   "grade": 1,
+   "title": "Hamstring injuries in England and Wales elite men's domestic cricket from 2010 to 2019"
+  },
+  {
+   "rank": 3,
+   "id": "CR-033",
+   "score": 5.0552,
+   "grade": 1,
+   "title": "Pace bowlers in cricket with history of lumbar stress fracture have increased risk of lower limb muscle strains, particularly calf strains"
+  },
+  {
+   "rank": 4,
+   "id": "CR-008",
+   "score": 4.9144,
+   "grade": 0,
+   "title": "Annual incidence and prevalence of injuries in elite male academy cricketers: A 4-year prospective cohort study"
+  },
+  {
+   "rank": 5,
+   "id": "CR-028",
+   "score": 4.9065,
+   "grade": 0,
+   "title": "Incidence and prevalence of elite male cricket injuries using updated consensus definitions"
+  },
+  {
+   "rank": 6,
+   "id": "CR-019",
+   "score": 4.8526,
+   "grade": 0,
+   "title": "Exercise-based injury prevention for community-level adolescent cricket pace bowlers: A cluster-randomised controlled trial"
+  },
+  {
+   "rank": 7,
+   "id": "CR-027",
+   "score": 4.7306,
+   "grade": 2,
+   "title": "Risk factors for hamstring injuries in Australian male professional cricket players"
+  },
+  {
+   "rank": 8,
+   "id": "CR-052",
+   "score": 4.6152,
+   "grade": 1,
+   "title": "Injury Prevention Strategies for Adolescent Cricket Pace Bowlers"
+  },
+  {
+   "rank": 9,
+   "id": "CR-051",
+   "score": 4.5054,
+   "grade": 0,
+   "title": "Injuries in Cricket"
+  },
+  {
+   "rank": 10,
+   "id": "CR-001",
+   "score": 4.3453,
+   "grade": 1,
+   "title": "Hamstring Strain Grade on MRI and Return to Play in Elite Australian Cricket Players"
+  }
+ ],
+ "Q06": [
+  {
+   "rank": 1,
+   "id": "CR-040",
+   "score": 8.5974,
+   "grade": 2,
+   "title": "Quantifying Workload and Injury Risk Among Cricket Fast Bowlers: A Systematic Review and Meta-Analysis"
+  },
+  {
+   "rank": 2,
+   "id": "CR-072",
+   "score": 8.4422,
+   "grade": 1,
+   "title": "Lumbar Stress Fractures in Cricket Players"
+  },
+  {
+   "rank": 3,
+   "id": "CR-024",
+   "score": 8.2731,
+   "grade": 0,
+   "title": "MRI bone marrow oedema precedes lumbar bone stress injury diagnosis in junior elite cricket fast bowlers"
+  },
+  {
+   "rank": 4,
+   "id": "CR-041",
+   "score": 8.1848,
+   "grade": 1,
+   "title": "Risk Factors and Successful Interventions for Cricket-Related Low Back Pain: An Updated Systematic Review"
+  },
+  {
+   "rank": 5,
+   "id": "CR-048",
+   "score": 8.1107,
+   "grade": 2,
+   "title": "Quantification of the demands of cricket bowling and the relationship to injury risk: a systematic review"
+  },
+  {
+   "rank": 6,
+   "id": "CR-039",
+   "score": 7.8694,
+   "grade": 1,
+   "title": "Injuries in Cricket: A Review"
+  },
+  {
+   "rank": 7,
+   "id": "CR-022",
+   "score": 7.8653,
+   "grade": 2,
+   "title": "Incidence and prevalence of lumbar stress fracture in English County Cricket fast bowlers, association with bowling workload and seasonal variation"
+  },
+  {
+   "rank": 8,
+   "id": "CR-003",
+   "score": 7.7549,
+   "grade": 1,
+   "title": "Incidence, prevalence and risk factors for symptomatic lumbar bone stress injury in female and male youth cricket bowlers"
+  },
+  {
+   "rank": 9,
+   "id": "CR-071",
+   "score": 7.5927,
+   "grade": 0,
+   "title": "Exercise Therapy in the Rehabilitation of Spondylolisthesis in Fast Bowlers in Cricket"
+  },
+  {
+   "rank": 10,
+   "id": "CR-044",
+   "score": 7.2834,
+   "grade": 1,
+   "title": "Management of lumbar bone stress injury in cricket fast bowlers and other athletes"
+  }
+ ],
+ "Q07": [
+  {
+   "rank": 1,
+   "id": "TN-033",
+   "score": 7.5796,
+   "grade": 2,
+   "title": "A systematic review of the best-practice return to play programs in tennis players"
+  },
+  {
+   "rank": 2,
+   "id": "TN-031",
+   "score": 7.1779,
+   "grade": 0,
+   "title": "Has Modern Tennis Changed the Mechanical Environment of the Elbow? A Narrative Review and the Cumulative Elbow Load Model"
+  },
+  {
+   "rank": 3,
+   "id": "TN-011",
+   "score": 6.8586,
+   "grade": 1,
+   "title": "Risk Contributors for Shoulder Injuries Among Adolescent Tennis Participants: A Prospective Group Study"
+  },
+  {
+   "rank": 4,
+   "id": "TN-034",
+   "score": 6.6185,
+   "grade": 2,
+   "title": "Elite Tennis Players with a Weak Rotator Cuff: The Paradox of Infraspinatus Atrophy - A Clinical Commentary and Practical Approach"
+  },
+  {
+   "rank": 5,
+   "id": "TN-036",
+   "score": 6.3924,
+   "grade": 1,
+   "title": "Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review"
+  },
+  {
+   "rank": 6,
+   "id": "TN-035",
+   "score": 6.2559,
+   "grade": 1,
+   "title": "Injury Risk Factors of the Tennis Serve: A Systematic Review and Meta-Analysis"
+  },
+  {
+   "rank": 7,
+   "id": "TN-014",
+   "score": 5.903,
+   "grade": 0,
+   "title": "Tennis Injuries Among German League Players: Investigating Patterns and Epidemiology of Acute and Chronic Injuries"
+  },
+  {
+   "rank": 8,
+   "id": "TN-074",
+   "score": 5.8799,
+   "grade": 0,
+   "title": "Lateral Epicondylitis"
+  },
+  {
+   "rank": 9,
+   "id": "TN-008",
+   "score": 5.8494,
+   "grade": 1,
+   "title": "Muscle Recruitment and Asymmetry in Bilateral Shoulder Injury Prevention Exercises: A Cross-Sectional Comparison Between Tennis Players and Non-Tennis Players"
+  },
+  {
+   "rank": 10,
+   "id": "TN-068",
+   "score": 5.799,
+   "grade": 0,
+   "title": "Tennis – preventing injury"
+  }
+ ],
+ "Q08": [
+  {
+   "rank": 1,
+   "id": "TN-019",
+   "score": 3.8028,
+   "grade": 1,
+   "title": "A one-season prospective study of injuries and illness in elite junior tennis"
+  },
+  {
+   "rank": 2,
+   "id": "TN-015",
+   "score": 3.7743,
+   "grade": 1,
+   "title": "Lower-Extremity Injuries Predominate in American High School Tennis Players"
+  },
+  {
+   "rank": 3,
+   "id": "TN-075",
+   "score": 3.6994,
+   "grade": 2,
+   "title": "Lobbing injury out of tennis: a review of the literature (MUARC Report 144)"
+  },
+  {
+   "rank": 4,
+   "id": "TN-030",
+   "score": 3.6973,
+   "grade": 1,
+   "title": "Early Sport Specialization and Intense Training in Junior Tennis Players: A Sport-Specific Review"
+  },
+  {
+   "rank": 5,
+   "id": "TN-032",
+   "score": 3.6845,
+   "grade": 2,
+   "title": "Tennis Serve Biomechanics, Joint Load Mechanics and Overuse Injuries: A Narrative Review"
+  },
+  {
+   "rank": 6,
+   "id": "TN-069",
+   "score": 3.6218,
+   "grade": 1,
+   "title": "Tennis Elbow (Lateral Epicondylitis)"
+  },
+  {
+   "rank": 7,
+   "id": "TN-036",
+   "score": 3.6137,
+   "grade": 1,
+   "title": "Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review"
+  },
+  {
+   "rank": 8,
+   "id": "TN-018",
+   "score": 3.602,
+   "grade": 1,
+   "title": "Tennis injury data from The Championships, Wimbledon, from 2003 to 2012"
+  },
+  {
+   "rank": 9,
+   "id": "TN-063",
+   "score": 3.5472,
+   "grade": 1,
+   "title": "Mount Sinai Health Beat: Kid Injuries"
+  },
+  {
+   "rank": 10,
+   "id": "TN-038",
+   "score": 3.4994,
+   "grade": 2,
+   "title": "Tennis overuse injuries in the upper extremity"
+  }
+ ],
+ "Q09": [
+  {
+   "rank": 1,
+   "id": "TN-014",
+   "score": 6.9902,
+   "grade": 0,
+   "title": "Tennis Injuries Among German League Players: Investigating Patterns and Epidemiology of Acute and Chronic Injuries"
+  },
+  {
+   "rank": 2,
+   "id": "TN-005",
+   "score": 6.1259,
+   "grade": 2,
+   "title": "Six-week effects of ankle bracing and taping on specific performance in tennis collegiate players: a randomized controlled trial"
+  },
+  {
+   "rank": 3,
+   "id": "TN-004",
+   "score": 5.8412,
+   "grade": 2,
+   "title": "Injury characteristics, outcome, and return to play after ankle sprains and Achilles tendon ruptures in tennis"
+  },
+  {
+   "rank": 4,
+   "id": "CR-050",
+   "score": 5.1875,
+   "grade": 0,
+   "title": "Medical-attention injuries in community cricket: a systematic review"
+  },
+  {
+   "rank": 5,
+   "id": "CR-007",
+   "score": 4.9819,
+   "grade": 0,
+   "title": "Assessment of sports injury knowledge and preventive practices among national-level professional cricket players in nepal: a cross-sectional study"
+  },
+  {
+   "rank": 6,
+   "id": "TN-023",
+   "score": 4.9751,
+   "grade": 1,
+   "title": "Kinematics analysis of ankle inversion ligamentous sprain injuries in sports: five cases from televised tennis competitions"
+  },
+  {
+   "rank": 7,
+   "id": "TN-009",
+   "score": 4.6803,
+   "grade": 0,
+   "title": "Musculoskeletal Injuries and Illness in Professional British Tennis Players: An Injury Surveillance Study"
+  },
+  {
+   "rank": 8,
+   "id": "TN-016",
+   "score": 4.6211,
+   "grade": 0,
+   "title": "Acute Tennis Injuries in the Recreational Tennis Player"
+  },
+  {
+   "rank": 9,
+   "id": "CR-002",
+   "score": 4.1781,
+   "grade": 0,
+   "title": "Head injury and guideline awareness: A cross-sectional survey of Australian community cricket players"
+  },
+  {
+   "rank": 10,
+   "id": "TN-075",
+   "score": 4.1455,
+   "grade": 1,
+   "title": "Lobbing injury out of tennis: a review of the literature (MUARC Report 144)"
+  }
+ ],
+ "Q10": [
+  {
+   "rank": 1,
+   "id": "CR-041",
+   "score": 4.6743,
+   "grade": 2,
+   "title": "Risk Factors and Successful Interventions for Cricket-Related Low Back Pain: An Updated Systematic Review"
+  },
+  {
+   "rank": 2,
+   "id": "CR-007",
+   "score": 4.589,
+   "grade": 2,
+   "title": "Assessment of sports injury knowledge and preventive practices among national-level professional cricket players in nepal: a cross-sectional study"
+  },
+  {
+   "rank": 3,
+   "id": "CR-056",
+   "score": 4.5093,
+   "grade": 1,
+   "title": "Which Extrinsic and Intrinsic Factors are Associated with Non-Contact Injuries in Adult Cricket Fast Bowlers?"
+  },
+  {
+   "rank": 4,
+   "id": "CR-008",
+   "score": 4.412,
+   "grade": 1,
+   "title": "Annual incidence and prevalence of injuries in elite male academy cricketers: A 4-year prospective cohort study"
+  },
+  {
+   "rank": 5,
+   "id": "CR-059",
+   "score": 4.329,
+   "grade": 2,
+   "title": "Measures to prevent cricket injuries: an overview"
+  },
+  {
+   "rank": 6,
+   "id": "CR-006",
+   "score": 4.2436,
+   "grade": 2,
+   "title": "Shoulder pain in amateur fast bowlers: A case example illustrating opportunities to embed prevention in undergraduate physiotherapy education"
+  },
+  {
+   "rank": 7,
+   "id": "CR-023",
+   "score": 4.1874,
+   "grade": 1,
+   "title": "Match injuries in Sri Lankan junior cricket: A prospective, longitudinal study"
+  },
+  {
+   "rank": 8,
+   "id": "CR-028",
+   "score": 4.164,
+   "grade": 1,
+   "title": "Incidence and prevalence of elite male cricket injuries using updated consensus definitions"
+  },
+  {
+   "rank": 9,
+   "id": "CR-053",
+   "score": 4.0844,
+   "grade": 1,
+   "title": "Risk Factors for Non-Contact Injury in Adolescent Cricket Pace Bowlers: A Systematic Review"
+  },
+  {
+   "rank": 10,
+   "id": "CR-047",
+   "score": 4.0227,
+   "grade": 1,
+   "title": "Prevalence and incidence of injuries among female cricket players: a systematic review and meta-analysis"
+  }
+ ]
+}

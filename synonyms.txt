@@ -1,0 +1,18 @@
+# Query-time synonym groups (Solr format: comma = equivalent terms).
+# Applied ONLY to the search analyzer, never at index time, so the stored
+# index statistics remain those of the original text. Each line links a
+# colloquial term used by athletes/coaches to the clinical terminology used
+# in research papers, which is the main vocabulary-mismatch problem observed
+# in this collection.
+tennis elbow, lateral epicondylitis, lateral epicondylalgia, lateral elbow tendinopathy, lateral epicondylosis
+golfer's elbow, medial epicondylitis, medial epicondylalgia
+lower back, low back, lumbar
+stress fracture, bone stress injury
+fast bowler, pace bowler, fast bowlers, pace bowlers
+workload, training load, bowling load
+side strain, internal oblique strain
+concussion, mild traumatic brain injury
+rehab, rehabilitation
+return to play, return to sport
+junior, youth, adolescent
+tennis leg, medial gastrocnemius strain

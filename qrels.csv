@@ -1,0 +1,347 @@
+qid,doc_id,relevance,origin,source_key,title
+Q01,CR-075,1,pool,W15,Cricket Australia Injury Report 2014
+Q01,CR-035,1,pool,10.1136/bjsm.2005.018515,Is bowling workload a risk factor for injury to Australian junior cricket fast bowlers?
+Q01,CR-028,0,pool,10.2147/oajsm.s117497,Incidence and prevalence of elite male cricket injuries using updated consensus definitions
+Q01,TN-070,0,pool,W20,Tennis Injury Prevention
+Q01,CR-072,2,pool,W06,Lumbar Stress Fractures in Cricket Players
+Q01,CR-023,0,pool,10.1016/j.jsams.2018.11.025,"Match injuries in Sri Lankan junior cricket: A prospective, longitudinal study"
+Q01,CR-037,2,pool,10.1136/bjsm.26.4.273,Spondylolysis in fast bowlers: principles of prevention and a survey of awareness among cricket coaches
+Q01,CR-074,1,pool,W08,Spondylolysis in Young Athletes
+Q01,CR-022,2,pool,10.1136/bmjsem-2019-000529,"Incidence and prevalence of lumbar stress fracture in English County Cricket fast bowlers, association with bowling workload and seasonal variation"
+Q01,CR-015,2,pool,10.1080/02640414.2022.2080161,Lumbar bone stress injuries and risk factors in adolescent cricket fast bowlers
+Q01,CR-041,2,pool,10.7759/cureus.79869,Risk Factors and Successful Interventions for Cricket-Related Low Back Pain: An Updated Systematic Review
+Q01,CR-058,2,pool,10.1080/026404100446784,Back injuries and the fast bowler in cricket
+Q01,CR-068,2,pool,W02,Junior Pace Bowling Workload Guidelines
+Q01,CR-039,1,pool,10.1007/s12178-026-10029-8,Injuries in Cricket: A Review
+Q01,CR-034,1,pool,10.1177/0363546509332430,Fast bowlers in cricket demonstrate up to 3- to 4-week delay between high workloads and increased risk of injury
+Q01,CR-006,0,pool,10.4102/sajp.v82i2.2304,Shoulder pain in amateur fast bowlers: A case example illustrating opportunities to embed prevention in undergraduate physiotherapy education
+Q01,CR-057,2,pool,10.1016/j.ptsp.2011.01.002,Lumbar vertebral stress injuries in fast bowlers: a review of prevalence and risk factors
+Q01,CR-049,2,pool,10.1016/j.ptsp.2019.11.007,Is there an association between external workload and lower-back injuries in cricket fast bowlers? A systematic review
+Q01,CR-019,1,pool,10.1016/j.jsams.2019.12.009,Exercise-based injury prevention for community-level adolescent cricket pace bowlers: A cluster-randomised controlled trial
+Q01,CR-053,1,pool,10.1007/s40279-017-0778-z,Risk Factors for Non-Contact Injury in Adolescent Cricket Pace Bowlers: A Systematic Review
+Q01,CR-036,1,pool,10.1016/s1440-2440(03)80031-2,Bowling workload and the risk of injury in elite cricket fast bowlers
+Q01,CR-029,2,pool,10.1016/j.jsams.2015.02.011,Lumbar load in adolescent fast bowlers: A prospective injury study
+Q01,CR-021,2,pool,10.1016/j.jsams.2020.06.014,Modifying bowling kinematics in cricket pace bowlers with exercise-based injury prevention: A cluster-randomised controlled trial
+Q01,CR-056,1,pool,10.1007/s40279-015-0383-y,Which Extrinsic and Intrinsic Factors are Associated with Non-Contact Injuries in Adult Cricket Fast Bowlers?
+Q01,CR-004,0,pool,10.1016/j.jsams.2026.06.001,Injury incidence and prevalence across the women's cricket performance pathway in England and Wales: a three-season retrospective cohort study
+Q01,CR-071,1,pool,W07,Exercise Therapy in the Rehabilitation of Spondylolisthesis in Fast Bowlers in Cricket
+Q01,CR-032,0,pool,MED:21809717,Posterior ankle impingement in fast bowlers in cricket
+Q01,CR-043,2,pool,10.1186/s13102-023-00732-1,Intrinsic variables associated with low back pain and lumbar spine injury in fast bowlers in cricket: a systematic review
+Q01,CR-016,2,pool,10.1249/mss.0000000000002512,Cricket Fast Bowling Technique and Lumbar Bone Stress Injury
+Q01,CR-038,2,pool,10.1136/bjsm.23.3.150,Back injuries to fast bowlers in cricket: a prospective study
+Q01,CR-040,1,pool,10.7759/cureus.104847,Quantifying Workload and Injury Risk Among Cricket Fast Bowlers: A Systematic Review and Meta-Analysis
+Q01,CR-044,1,pool,10.17159/2078-516x/2023/v35i1a15172,Management of lumbar bone stress injury in cricket fast bowlers and other athletes
+Q01,CR-008,0,pool,10.1016/j.jsampl.2023.100050,Annual incidence and prevalence of injuries in elite male academy cricketers: A 4-year prospective cohort study
+Q01,CR-024,1,pool,10.1136/bjsports-2017-097930,MRI bone marrow oedema precedes lumbar bone stress injury diagnosis in junior elite cricket fast bowlers
+Q01,CR-033,0,pool,10.2147/oajsm.s10623,"Pace bowlers in cricket with history of lumbar stress fracture have increased risk of lower limb muscle strains, particularly calf strains"
+Q01,CR-003,2,pool,10.1016/j.jsams.2026.06.017,"Incidence, prevalence and risk factors for symptomatic lumbar bone stress injury in female and male youth cricket bowlers"
+Q01,TN-053,0,pool,10.52383/itfcoaching.v33i96.685,A Coaches Guide to Prevention and Care of Lower Extremity Injuries in Tennis Players
+Q01,CR-052,1,pool,10.1007/s40279-018-0981-6,Injury Prevention Strategies for Adolescent Cricket Pace Bowlers
+Q01,CR-063,2,pool,W01,Australian Cricket Junior Bowling Guidelines
+Q01,CR-062,1,pool,W13,ECB Fast Bowling Match Directives
+Q01,TN-076,0,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q02,TN-040,1,pool,10.1155/2020/6965381,Management of Lateral Epicondylitis: A Narrative Literature Review
+Q02,TN-045,1,pool,10.1136/bjsports-2012-091164,Epidemiology of musculoskeletal injury in the tennis player
+Q02,TN-014,0,pool,10.2147/oajsm.s460907,Tennis Injuries Among German League Players: Investigating Patterns and Epidemiology of Acute and Chronic Injuries
+Q02,TN-028,1,pool,10.1016/s0140-6736(02)07811-x,"Corticosteroid injections, physiotherapy, or a wait-and-see policy for lateral epicondylitis: a randomised controlled trial"
+Q02,TN-052,1,pool,MED:11761209,Orthotic devices for tennis elbow: a systematic review
+Q02,TN-063,0,pool,W36,Mount Sinai Health Beat: Kid Injuries
+Q02,TN-068,1,pool,W23,Tennis – preventing injury
+Q02,TN-002,2,pool,10.7759/cureus.106135,Association Between the Backhand Technique and the Prevalence of Dominant-Arm Elbow Pain and Low Back Pain in Tennis Players: A Cross-Sectional Study
+Q02,TN-074,2,pool,W28,Lateral Epicondylitis
+Q02,TN-039,1,pool,10.1249/jsr.0000000000000760,Common and Less Well-known Upper-limb Injuries in Elite Tennis Players
+Q02,TN-065,2,pool,W24,Tennis elbow
+Q02,TN-043,1,pool,10.1177/0269215513491974,Is eccentric exercise an effective treatment for lateral epicondylitis? A systematic review
+Q02,TN-029,2,pool,10.1177/036354657900700405,"An epidemiologic study of tennis elbow. Incidence, recurrence, and effectiveness of prevention strategies"
+Q02,TN-051,0,pool,10.2519/jospt.2002.32.6.293,"Interval sport programs: guidelines for baseball, tennis, and golf"
+Q02,TN-036,1,pool,10.3390/sports13100336,Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review
+Q02,TN-031,2,pool,10.26603/001c.172626,Has Modern Tennis Changed the Mechanical Environment of the Elbow? A Narrative Review and the Cumulative Elbow Load Model
+Q02,TN-069,2,pool,W21,Tennis Elbow (Lateral Epicondylitis)
+Q02,TN-037,1,pool,10.7759/cureus.47706,A Review of Physiotherapy Techniques Used in the Treatment of Tennis Elbow
+Q02,TN-064,2,pool,W22,Tennis elbow
+Q02,TN-035,1,pool,10.1177/27536351251374616,Injury Risk Factors of the Tennis Serve: A Systematic Review and Meta-Analysis
+Q02,TN-038,1,pool,10.1007/s00256-020-03634-2,Tennis overuse injuries in the upper extremity
+Q02,TN-016,0,pool,10.1177/2325967120973672,Acute Tennis Injuries in the Recreational Tennis Player
+Q02,TN-071,1,pool,W30,Assessment of Tennis Elbow
+Q02,TN-072,2,pool,W29,Biomechanics of Lateral Epicondylitis
+Q02,TN-066,2,pool,W39,Elbow tendinopathy (tennis and golfer's elbow) – patient fact sheet
+Q02,TN-057,0,pool,10.52383/itfcoaching.v30i88.353,The incidence of injuries across various tennis surfaces: A systematic review
+Q02,TN-042,1,pool,10.2519/jospt.2015.5841,Management of Lateral Elbow Tendinopathy: One Size Does Not Fit All
+Q02,TN-067,1,pool,W27,Tennis Fact Sheet (Smartplay)
+Q02,TN-048,2,pool,10.1136/bjsm.2007.036723,"Lateral epicondylitis in tennis: update on aetiology, biomechanics and treatment"
+Q02,TN-034,0,pool,10.26603/001c.142211,Elite Tennis Players with a Weak Rotator Cuff: The Paradox of Infraspinatus Atrophy - A Clinical Commentary and Practical Approach
+Q02,TN-020,1,pool,10.1177/0363546514568087,The epidemiology and health care burden of tennis elbow: a population-based study
+Q02,TN-032,1,pool,10.1186/s40798-026-01015-y,"Tennis Serve Biomechanics, Joint Load Mechanics and Overuse Injuries: A Narrative Review"
+Q02,TN-026,1,pool,10.1136/bmj.38961.584653.ae,"Mobilisation with movement and exercise, corticosteroid injection, or wait and see for tennis elbow: randomised trial"
+Q02,TN-076,0,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q03,CR-073,1,pool,W16,Shoulder Impingement (Internal)
+Q03,CR-021,0,pool,10.1016/j.jsams.2020.06.014,Modifying bowling kinematics in cricket pace bowlers with exercise-based injury prevention: A cluster-randomised controlled trial
+Q03,CR-042,2,pool,10.1007/s43465-023-00931-5,Criterion-Based Rehabilitation and Return to Play in Fast Bowlers Following Arthroscopic Bankart Repair: Recommendations Based on a Detailed Clinical Review
+Q03,TN-049,0,pool,10.1136/bjsm.2005.023218,Shoulder injuries in tennis players
+Q03,TN-011,0,pool,10.1177/23259671251351322,Risk Contributors for Shoulder Injuries Among Adolescent Tennis Participants: A Prospective Group Study
+Q03,CR-075,1,pool,W15,Cricket Australia Injury Report 2014
+Q03,TN-050,0,pool,10.1136/bjsm.2005.023184,"Tennis injuries: occurrence, aetiology, and prevention"
+Q03,CR-056,1,pool,10.1007/s40279-015-0383-y,Which Extrinsic and Intrinsic Factors are Associated with Non-Contact Injuries in Adult Cricket Fast Bowlers?
+Q03,CR-071,0,pool,W07,Exercise Therapy in the Rehabilitation of Spondylolisthesis in Fast Bowlers in Cricket
+Q03,CR-012,1,pool,10.1097/jsm.0000000000000933,"A Higher Playing Standard, Bowling, and Intermittent Helmet Use Are Related to a Greater Odds of Injury or Concussion in Cricket"
+Q03,TN-036,0,pool,10.3390/sports13100336,Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review
+Q03,TN-008,0,pool,10.3390/healthcare13101153,Muscle Recruitment and Asymmetry in Bilateral Shoulder Injury Prevention Exercises: A Cross-Sectional Comparison Between Tennis Players and Non-Tennis Players
+Q03,CR-070,1,pool,W05,Cricket – preventing injury
+Q03,CR-007,0,pool,10.1186/s13102-025-01203-5,Assessment of sports injury knowledge and preventive practices among national-level professional cricket players in nepal: a cross-sectional study
+Q03,TN-034,0,pool,10.26603/001c.142211,Elite Tennis Players with a Weak Rotator Cuff: The Paradox of Infraspinatus Atrophy - A Clinical Commentary and Practical Approach
+Q03,CR-019,1,pool,10.1016/j.jsams.2019.12.009,Exercise-based injury prevention for community-level adolescent cricket pace bowlers: A cluster-randomised controlled trial
+Q03,TN-070,0,pool,W20,Tennis Injury Prevention
+Q03,CR-005,1,pool,10.1177/17585732251344257,Shoulder injuries in elite female cricket players: Insights from eight seasons
+Q03,CR-039,1,pool,10.1007/s12178-026-10029-8,Injuries in Cricket: A Review
+Q03,CR-069,1,pool,W04,Cricket Fact Sheet (Smartplay)
+Q03,CR-006,2,pool,10.4102/sajp.v82i2.2304,Shoulder pain in amateur fast bowlers: A case example illustrating opportunities to embed prevention in undergraduate physiotherapy education
+Q03,CR-072,0,pool,W06,Lumbar Stress Fractures in Cricket Players
+Q03,CR-018,0,pool,10.1016/j.ptsp.2021.03.013,The uptake of the Nordic hamstring exercise programme as an injury prevention strategy in professional cricket in the United Kingdom and barriers to implementation
+Q03,CR-041,0,pool,10.7759/cureus.79869,Risk Factors and Successful Interventions for Cricket-Related Low Back Pain: An Updated Systematic Review
+Q03,TN-068,0,pool,W23,Tennis – preventing injury
+Q03,CR-047,1,pool,10.11124/jbies-21-00120,Prevalence and incidence of injuries among female cricket players: a systematic review and meta-analysis
+Q03,CR-043,0,pool,10.1186/s13102-023-00732-1,Intrinsic variables associated with low back pain and lumbar spine injury in fast bowlers in cricket: a systematic review
+Q03,CR-045,2,pool,10.1007/s43465-023-00963-x,Shoulder Injuries in Modern Cricket: Should an Increase Be Anticipated?
+Q03,CR-059,0,pool,10.2165/00007256-199928040-00004,Measures to prevent cricket injuries: an overview
+Q03,CR-052,1,pool,10.1007/s40279-018-0981-6,Injury Prevention Strategies for Adolescent Cricket Pace Bowlers
+Q03,TN-076,0,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q04,TN-019,1,pool,10.1111/sms.12471,A one-season prospective study of injuries and illness in elite junior tennis
+Q04,TN-025,1,pool,10.1136/bjsm.2007.037747,"MRI findings in the lumbar spines of asymptomatic, adolescent, elite tennis players"
+Q04,CR-063,0,pool,W01,Australian Cricket Junior Bowling Guidelines
+Q04,CR-014,0,pool,10.4102/sajp.v78i1.1756,Injury surveillance in community cricket: A new inning for South Africa
+Q04,TN-018,0,pool,10.1136/bjsports-2015-095552,"Tennis injury data from The Championships, Wimbledon, from 2003 to 2012"
+Q04,TN-016,0,pool,10.1177/2325967120973672,Acute Tennis Injuries in the Recreational Tennis Player
+Q04,TN-006,1,pool,10.1177/19417381251387672,Tennis 10+ Warm-Up and Cool-Down Program: A 1-Year Longitudinal Analysis of Compliance and Injury Rates in Adult Recreational Tennis Players
+Q04,CR-024,0,pool,10.1136/bjsports-2017-097930,MRI bone marrow oedema precedes lumbar bone stress injury diagnosis in junior elite cricket fast bowlers
+Q04,TN-058,2,pool,10.52383/itfcoaching.v29i83.49,Adolescent female tennis players: Injury prevalence and prevention
+Q04,CR-003,0,pool,10.1016/j.jsams.2026.06.017,"Incidence, prevalence and risk factors for symptomatic lumbar bone stress injury in female and male youth cricket bowlers"
+Q04,TN-011,2,pool,10.1177/23259671251351322,Risk Contributors for Shoulder Injuries Among Adolescent Tennis Participants: A Prospective Group Study
+Q04,TN-035,1,pool,10.1177/27536351251374616,Injury Risk Factors of the Tennis Serve: A Systematic Review and Meta-Analysis
+Q04,TN-022,2,pool,10.1111/j.1600-0838.2010.01129.x,Injury risk factors in junior tennis players: a prospective 2-year study
+Q04,TN-068,1,pool,W23,Tennis – preventing injury
+Q04,CR-015,0,pool,10.1080/02640414.2022.2080161,Lumbar bone stress injuries and risk factors in adolescent cricket fast bowlers
+Q04,TN-008,1,pool,10.3390/healthcare13101153,Muscle Recruitment and Asymmetry in Bilateral Shoulder Injury Prevention Exercises: A Cross-Sectional Comparison Between Tennis Players and Non-Tennis Players
+Q04,TN-072,0,pool,W29,Biomechanics of Lateral Epicondylitis
+Q04,CR-052,0,pool,10.1007/s40279-018-0981-6,Injury Prevention Strategies for Adolescent Cricket Pace Bowlers
+Q04,TN-009,0,pool,10.26603/001c.147519,Musculoskeletal Injuries and Illness in Professional British Tennis Players: An Injury Surveillance Study
+Q04,CR-027,0,pool,10.1016/j.jshs.2017.05.004,Risk factors for hamstring injuries in Australian male professional cricket players
+Q04,CR-029,0,pool,10.1016/j.jsams.2015.02.011,Lumbar load in adolescent fast bowlers: A prospective injury study
+Q04,CR-019,0,pool,10.1016/j.jsams.2019.12.009,Exercise-based injury prevention for community-level adolescent cricket pace bowlers: A cluster-randomised controlled trial
+Q04,TN-036,2,pool,10.3390/sports13100336,Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review
+Q04,TN-032,1,pool,10.1186/s40798-026-01015-y,"Tennis Serve Biomechanics, Joint Load Mechanics and Overuse Injuries: A Narrative Review"
+Q04,TN-027,0,pool,10.1136/bjsm.2005.023465,The incidence and distribution of stress fractures in elite tennis players
+Q04,TN-030,2,pool,10.1177/19417381251393642,Early Sport Specialization and Intense Training in Junior Tennis Players: A Sport-Specific Review
+Q04,TN-063,2,pool,W36,Mount Sinai Health Beat: Kid Injuries
+Q04,CR-053,0,pool,10.1007/s40279-017-0778-z,Risk Factors for Non-Contact Injury in Adolescent Cricket Pace Bowlers: A Systematic Review
+Q04,TN-034,0,pool,10.26603/001c.142211,Elite Tennis Players with a Weak Rotator Cuff: The Paradox of Infraspinatus Atrophy - A Clinical Commentary and Practical Approach
+Q04,CR-040,0,pool,10.7759/cureus.104847,Quantifying Workload and Injury Risk Among Cricket Fast Bowlers: A Systematic Review and Meta-Analysis
+Q04,CR-023,0,pool,10.1016/j.jsams.2018.11.025,"Match injuries in Sri Lankan junior cricket: A prospective, longitudinal study"
+Q04,TN-044,0,pool,10.1136/bjsports-2013-093196,The development of fatigue during match-play tennis
+Q04,TN-053,1,pool,10.52383/itfcoaching.v33i96.685,A Coaches Guide to Prevention and Care of Lower Extremity Injuries in Tennis Players
+Q04,TN-002,0,pool,10.7759/cureus.106135,Association Between the Backhand Technique and the Prevalence of Dominant-Arm Elbow Pain and Low Back Pain in Tennis Players: A Cross-Sectional Study
+Q04,TN-041,1,pool,10.1007/s12178-018-9452-9,Epidemiology of injuries in tennis players
+Q04,TN-015,1,pool,10.1016/j.asmr.2023.100811,Lower-Extremity Injuries Predominate in American High School Tennis Players
+Q04,TN-067,1,pool,W27,Tennis Fact Sheet (Smartplay)
+Q04,TN-056,1,pool,W37,LTA and Podium Analytics partner to address injury in youth tennis
+Q04,CR-035,0,pool,10.1136/bjsm.2005.018515,Is bowling workload a risk factor for injury to Australian junior cricket fast bowlers?
+Q04,CR-068,0,pool,W02,Junior Pace Bowling Workload Guidelines
+Q04,TN-076,0,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q05,TN-016,0,pool,10.1177/2325967120973672,Acute Tennis Injuries in the Recreational Tennis Player
+Q05,TN-024,0,pool,10.1371/journal.pone.0015858,Large asymmetric hypertrophy of rectus abdominis muscle in professional tennis players
+Q05,CR-018,2,pool,10.1016/j.ptsp.2021.03.013,The uptake of the Nordic hamstring exercise programme as an injury prevention strategy in professional cricket in the United Kingdom and barriers to implementation
+Q05,CR-052,1,pool,10.1007/s40279-018-0981-6,Injury Prevention Strategies for Adolescent Cricket Pace Bowlers
+Q05,TN-011,0,pool,10.1177/23259671251351322,Risk Contributors for Shoulder Injuries Among Adolescent Tennis Participants: A Prospective Group Study
+Q05,CR-025,0,pool,10.1016/j.jsams.2019.05.020,MRI findings are associated with time to return to play in first class cricket fast bowlers with side strain in Australia and England
+Q05,CR-033,1,pool,10.2147/oajsm.s10623,"Pace bowlers in cricket with history of lumbar stress fracture have increased risk of lower limb muscle strains, particularly calf strains"
+Q05,CR-059,0,pool,10.2165/00007256-199928040-00004,Measures to prevent cricket injuries: an overview
+Q05,CR-009,0,pool,10.1016/j.jsams.2022.12.002,Comparison of injury profiles between elite Australian male and female cricket players
+Q05,CR-027,2,pool,10.1016/j.jshs.2017.05.004,Risk factors for hamstring injuries in Australian male professional cricket players
+Q05,CR-008,0,pool,10.1016/j.jsampl.2023.100050,Annual incidence and prevalence of injuries in elite male academy cricketers: A 4-year prospective cohort study
+Q05,TN-050,0,pool,10.1136/bjsm.2005.023184,"Tennis injuries: occurrence, aetiology, and prevention"
+Q05,CR-070,0,pool,W05,Cricket – preventing injury
+Q05,CR-019,0,pool,10.1016/j.jsams.2019.12.009,Exercise-based injury prevention for community-level adolescent cricket pace bowlers: A cluster-randomised controlled trial
+Q05,CR-007,0,pool,10.1186/s13102-025-01203-5,Assessment of sports injury knowledge and preventive practices among national-level professional cricket players in nepal: a cross-sectional study
+Q05,CR-006,0,pool,10.4102/sajp.v82i2.2304,Shoulder pain in amateur fast bowlers: A case example illustrating opportunities to embed prevention in undergraduate physiotherapy education
+Q05,CR-028,0,pool,10.2147/oajsm.s117497,Incidence and prevalence of elite male cricket injuries using updated consensus definitions
+Q05,CR-074,0,pool,W08,Spondylolysis in Young Athletes
+Q05,TN-036,0,pool,10.3390/sports13100336,Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review
+Q05,CR-075,0,pool,W15,Cricket Australia Injury Report 2014
+Q05,TN-070,0,pool,W20,Tennis Injury Prevention
+Q05,TN-053,0,pool,10.52383/itfcoaching.v33i96.685,A Coaches Guide to Prevention and Care of Lower Extremity Injuries in Tennis Players
+Q05,TN-068,0,pool,W23,Tennis – preventing injury
+Q05,CR-051,0,pool,10.1177/1941738117732318,Injuries in Cricket
+Q05,TN-058,0,pool,10.52383/itfcoaching.v29i83.49,Adolescent female tennis players: Injury prevalence and prevention
+Q05,CR-001,1,pool,10.1097/jsm.0000000000001511,Hamstring Strain Grade on MRI and Return to Play in Elite Australian Cricket Players
+Q05,CR-043,0,pool,10.1186/s13102-023-00732-1,Intrinsic variables associated with low back pain and lumbar spine injury in fast bowlers in cricket: a systematic review
+Q05,CR-054,0,pool,10.1016/j.jsams.2016.08.016,"Side strain in sport: a narrative review of pathomechanics, diagnosis, imaging and management for the clinician"
+Q05,CR-039,0,pool,10.1007/s12178-026-10029-8,Injuries in Cricket: A Review
+Q05,CR-021,0,pool,10.1016/j.jsams.2020.06.014,Modifying bowling kinematics in cricket pace bowlers with exercise-based injury prevention: A cluster-randomised controlled trial
+Q05,CR-013,1,pool,10.1016/j.jsams.2022.02.001,Hamstring injuries in England and Wales elite men's domestic cricket from 2010 to 2019
+Q05,TN-076,0,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q06,CR-053,1,pool,10.1007/s40279-017-0778-z,Risk Factors for Non-Contact Injury in Adolescent Cricket Pace Bowlers: A Systematic Review
+Q06,CR-031,2,pool,10.1136/bjsports-2013-092524,Spikes in acute workload are associated with increased injury risk in elite cricket fast bowlers
+Q06,CR-021,0,pool,10.1016/j.jsams.2020.06.014,Modifying bowling kinematics in cricket pace bowlers with exercise-based injury prevention: A cluster-randomised controlled trial
+Q06,CR-029,0,pool,10.1016/j.jsams.2015.02.011,Lumbar load in adolescent fast bowlers: A prospective injury study
+Q06,CR-032,0,pool,MED:21809717,Posterior ankle impingement in fast bowlers in cricket
+Q06,CR-003,1,pool,10.1016/j.jsams.2026.06.017,"Incidence, prevalence and risk factors for symptomatic lumbar bone stress injury in female and male youth cricket bowlers"
+Q06,CR-034,2,pool,10.1177/0363546509332430,Fast bowlers in cricket demonstrate up to 3- to 4-week delay between high workloads and increased risk of injury
+Q06,CR-075,1,pool,W15,Cricket Australia Injury Report 2014
+Q06,CR-030,2,pool,10.1136/bjsports-2014-093683,"Cricket fast bowling workload patterns as risk factors for tendon, muscle, bone and joint injuries"
+Q06,CR-039,1,pool,10.1007/s12178-026-10029-8,Injuries in Cricket: A Review
+Q06,CR-022,2,pool,10.1136/bmjsem-2019-000529,"Incidence and prevalence of lumbar stress fracture in English County Cricket fast bowlers, association with bowling workload and seasonal variation"
+Q06,CR-026,2,pool,10.1016/j.jsams.2017.07.009,High acute:chronic workloads are associated with injury in England & Wales Cricket Board Development Programme fast bowlers
+Q06,CR-056,1,pool,10.1007/s40279-015-0383-y,Which Extrinsic and Intrinsic Factors are Associated with Non-Contact Injuries in Adult Cricket Fast Bowlers?
+Q06,CR-015,1,pool,10.1080/02640414.2022.2080161,Lumbar bone stress injuries and risk factors in adolescent cricket fast bowlers
+Q06,CR-058,0,pool,10.1080/026404100446784,Back injuries and the fast bowler in cricket
+Q06,CR-048,2,pool,10.1186/s13102-021-00335-8,Quantification of the demands of cricket bowling and the relationship to injury risk: a systematic review
+Q06,CR-041,1,pool,10.7759/cureus.79869,Risk Factors and Successful Interventions for Cricket-Related Low Back Pain: An Updated Systematic Review
+Q06,CR-049,2,pool,10.1016/j.ptsp.2019.11.007,Is there an association between external workload and lower-back injuries in cricket fast bowlers? A systematic review
+Q06,CR-036,2,pool,10.1016/s1440-2440(03)80031-2,Bowling workload and the risk of injury in elite cricket fast bowlers
+Q06,CR-052,1,pool,10.1007/s40279-018-0981-6,Injury Prevention Strategies for Adolescent Cricket Pace Bowlers
+Q06,CR-072,1,pool,W06,Lumbar Stress Fractures in Cricket Players
+Q06,CR-019,0,pool,10.1016/j.jsams.2019.12.009,Exercise-based injury prevention for community-level adolescent cricket pace bowlers: A cluster-randomised controlled trial
+Q06,CR-024,0,pool,10.1136/bjsports-2017-097930,MRI bone marrow oedema precedes lumbar bone stress injury diagnosis in junior elite cricket fast bowlers
+Q06,CR-028,1,pool,10.2147/oajsm.s117497,Incidence and prevalence of elite male cricket injuries using updated consensus definitions
+Q06,CR-040,2,pool,10.7759/cureus.104847,Quantifying Workload and Injury Risk Among Cricket Fast Bowlers: A Systematic Review and Meta-Analysis
+Q06,CR-071,0,pool,W07,Exercise Therapy in the Rehabilitation of Spondylolisthesis in Fast Bowlers in Cricket
+Q06,CR-035,2,pool,10.1136/bjsm.2005.018515,Is bowling workload a risk factor for injury to Australian junior cricket fast bowlers?
+Q06,CR-044,1,pool,10.17159/2078-516x/2023/v35i1a15172,Management of lumbar bone stress injury in cricket fast bowlers and other athletes
+Q06,CR-033,0,pool,10.2147/oajsm.s10623,"Pace bowlers in cricket with history of lumbar stress fracture have increased risk of lower limb muscle strains, particularly calf strains"
+Q06,TN-076,0,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q06,CR-068,2,assessor_search,W02,Junior Pace Bowling Workload Guidelines
+Q06,CR-063,2,assessor_search,W01,Australian Cricket Junior Bowling Guidelines
+Q06,CR-062,2,assessor_search,W13,ECB Fast Bowling Match Directives
+Q07,TN-032,1,pool,10.1186/s40798-026-01015-y,"Tennis Serve Biomechanics, Joint Load Mechanics and Overuse Injuries: A Narrative Review"
+Q07,TN-033,2,pool,10.1371/journal.pone.0317877,A systematic review of the best-practice return to play programs in tennis players
+Q07,CR-071,0,pool,W07,Exercise Therapy in the Rehabilitation of Spondylolisthesis in Fast Bowlers in Cricket
+Q07,CR-041,0,pool,10.7759/cureus.79869,Risk Factors and Successful Interventions for Cricket-Related Low Back Pain: An Updated Systematic Review
+Q07,TN-050,0,pool,10.1136/bjsm.2005.023184,"Tennis injuries: occurrence, aetiology, and prevention"
+Q07,TN-011,1,pool,10.1177/23259671251351322,Risk Contributors for Shoulder Injuries Among Adolescent Tennis Participants: A Prospective Group Study
+Q07,CR-042,0,pool,10.1007/s43465-023-00931-5,Criterion-Based Rehabilitation and Return to Play in Fast Bowlers Following Arthroscopic Bankart Repair: Recommendations Based on a Detailed Clinical Review
+Q07,TN-012,0,pool,10.1177/23259671241241551,Epidemiology of Musculoskeletal Injuries in Tennis Players During the French Open Grand Slam Tournament From 2011 to 2022
+Q07,TN-034,2,pool,10.26603/001c.142211,Elite Tennis Players with a Weak Rotator Cuff: The Paradox of Infraspinatus Atrophy - A Clinical Commentary and Practical Approach
+Q07,CR-005,0,pool,10.1177/17585732251344257,Shoulder injuries in elite female cricket players: Insights from eight seasons
+Q07,TN-044,0,pool,10.1136/bjsports-2013-093196,The development of fatigue during match-play tennis
+Q07,TN-031,0,pool,10.26603/001c.172626,Has Modern Tennis Changed the Mechanical Environment of the Elbow? A Narrative Review and the Cumulative Elbow Load Model
+Q07,TN-041,0,pool,10.1007/s12178-018-9452-9,Epidemiology of injuries in tennis players
+Q07,TN-014,0,pool,10.2147/oajsm.s460907,Tennis Injuries Among German League Players: Investigating Patterns and Epidemiology of Acute and Chronic Injuries
+Q07,TN-008,1,pool,10.3390/healthcare13101153,Muscle Recruitment and Asymmetry in Bilateral Shoulder Injury Prevention Exercises: A Cross-Sectional Comparison Between Tennis Players and Non-Tennis Players
+Q07,TN-002,0,pool,10.7759/cureus.106135,Association Between the Backhand Technique and the Prevalence of Dominant-Arm Elbow Pain and Low Back Pain in Tennis Players: A Cross-Sectional Study
+Q07,TN-036,1,pool,10.3390/sports13100336,Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review
+Q07,TN-038,1,pool,10.1007/s00256-020-03634-2,Tennis overuse injuries in the upper extremity
+Q07,TN-057,0,pool,10.52383/itfcoaching.v30i88.353,The incidence of injuries across various tennis surfaces: A systematic review
+Q07,CR-012,0,pool,10.1097/jsm.0000000000000933,"A Higher Playing Standard, Bowling, and Intermittent Helmet Use Are Related to a Greater Odds of Injury or Concussion in Cricket"
+Q07,TN-046,0,pool,10.1177/1941738111414175,An 8-stage model for evaluating the tennis serve: implications for performance enhancement and injury prevention
+Q07,TN-039,1,pool,10.1249/jsr.0000000000000760,Common and Less Well-known Upper-limb Injuries in Elite Tennis Players
+Q07,TN-018,0,pool,10.1136/bjsports-2015-095552,"Tennis injury data from The Championships, Wimbledon, from 2003 to 2012"
+Q07,CR-040,0,pool,10.7759/cureus.104847,Quantifying Workload and Injury Risk Among Cricket Fast Bowlers: A Systematic Review and Meta-Analysis
+Q07,TN-035,1,pool,10.1177/27536351251374616,Injury Risk Factors of the Tennis Serve: A Systematic Review and Meta-Analysis
+Q07,TN-007,1,pool,10.1111/sms.70064,Anterior Cruciate Ligament Injuries in Tennis: Injury Mechanism and Return to Sport Rates Following Injury
+Q07,TN-072,0,pool,W29,Biomechanics of Lateral Epicondylitis
+Q07,TN-074,0,pool,W28,Lateral Epicondylitis
+Q07,TN-009,0,pool,10.26603/001c.147519,Musculoskeletal Injuries and Illness in Professional British Tennis Players: An Injury Surveillance Study
+Q07,CR-045,0,pool,10.1007/s43465-023-00963-x,Shoulder Injuries in Modern Cricket: Should an Increase Be Anticipated?
+Q07,TN-049,1,pool,10.1136/bjsm.2005.023218,Shoulder injuries in tennis players
+Q07,TN-047,0,pool,10.1136/bjsm.2009.064915,"Consensus statement on epidemiological studies of medical conditions in tennis, April 2009"
+Q07,TN-068,0,pool,W23,Tennis – preventing injury
+Q07,TN-051,2,pool,10.2519/jospt.2002.32.6.293,"Interval sport programs: guidelines for baseball, tennis, and golf"
+Q07,CR-073,1,pool,W16,Shoulder Impingement (Internal)
+Q07,TN-010,0,pool,10.1002/msc.70190,Musculoskeletal Injury Patterns and Associations With Potentially Modifiable Factors Among Recreational Tennis Players: A Cross-Sectional Study
+Q07,TN-076,0,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q08,TN-009,1,pool,10.26603/001c.147519,Musculoskeletal Injuries and Illness in Professional British Tennis Players: An Injury Surveillance Study
+Q08,TN-041,2,pool,10.1007/s12178-018-9452-9,Epidemiology of injuries in tennis players
+Q08,TN-032,2,pool,10.1186/s40798-026-01015-y,"Tennis Serve Biomechanics, Joint Load Mechanics and Overuse Injuries: A Narrative Review"
+Q08,TN-068,1,pool,W23,Tennis – preventing injury
+Q08,TN-030,1,pool,10.1177/19417381251393642,Early Sport Specialization and Intense Training in Junior Tennis Players: A Sport-Specific Review
+Q08,TN-038,2,pool,10.1007/s00256-020-03634-2,Tennis overuse injuries in the upper extremity
+Q08,TN-074,1,pool,W28,Lateral Epicondylitis
+Q08,TN-015,1,pool,10.1016/j.asmr.2023.100811,Lower-Extremity Injuries Predominate in American High School Tennis Players
+Q08,TN-006,0,pool,10.1177/19417381251387672,Tennis 10+ Warm-Up and Cool-Down Program: A 1-Year Longitudinal Analysis of Compliance and Injury Rates in Adult Recreational Tennis Players
+Q08,TN-027,1,pool,10.1136/bjsm.2005.023465,The incidence and distribution of stress fractures in elite tennis players
+Q08,TN-075,2,pool,W33,Lobbing injury out of tennis: a review of the literature (MUARC Report 144)
+Q08,TN-014,2,pool,10.2147/oajsm.s460907,Tennis Injuries Among German League Players: Investigating Patterns and Epidemiology of Acute and Chronic Injuries
+Q08,TN-018,1,pool,10.1136/bjsports-2015-095552,"Tennis injury data from The Championships, Wimbledon, from 2003 to 2012"
+Q08,TN-036,1,pool,10.3390/sports13100336,Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review
+Q08,TN-070,1,pool,W20,Tennis Injury Prevention
+Q08,CR-057,0,pool,10.1016/j.ptsp.2011.01.002,Lumbar vertebral stress injuries in fast bowlers: a review of prevalence and risk factors
+Q08,TN-029,1,pool,10.1177/036354657900700405,"An epidemiologic study of tennis elbow. Incidence, recurrence, and effectiveness of prevention strategies"
+Q08,TN-045,2,pool,10.1136/bjsports-2012-091164,Epidemiology of musculoskeletal injury in the tennis player
+Q08,TN-019,1,pool,10.1111/sms.12471,A one-season prospective study of injuries and illness in elite junior tennis
+Q08,TN-063,1,pool,W36,Mount Sinai Health Beat: Kid Injuries
+Q08,CR-035,0,pool,10.1136/bjsm.2005.018515,Is bowling workload a risk factor for injury to Australian junior cricket fast bowlers?
+Q08,TN-002,1,pool,10.7759/cureus.106135,Association Between the Backhand Technique and the Prevalence of Dominant-Arm Elbow Pain and Low Back Pain in Tennis Players: A Cross-Sectional Study
+Q08,TN-016,0,pool,10.1177/2325967120973672,Acute Tennis Injuries in the Recreational Tennis Player
+Q08,CR-059,0,pool,10.2165/00007256-199928040-00004,Measures to prevent cricket injuries: an overview
+Q08,TN-011,1,pool,10.1177/23259671251351322,Risk Contributors for Shoulder Injuries Among Adolescent Tennis Participants: A Prospective Group Study
+Q08,TN-069,1,pool,W21,Tennis Elbow (Lateral Epicondylitis)
+Q08,TN-076,1,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q08,TN-039,2,assessor_search,10.1249/jsr.0000000000000760,Common and Less Well-known Upper-limb Injuries in Elite Tennis Players
+Q08,TN-050,1,assessor_search,10.1136/bjsm.2005.023184,"Tennis injuries: occurrence, aetiology, and prevention"
+Q08,TN-057,1,assessor_search,10.52383/itfcoaching.v30i88.353,The incidence of injuries across various tennis surfaces: A systematic review
+Q08,TN-067,1,assessor_search,W27,Tennis Fact Sheet (Smartplay)
+Q09,CR-059,0,pool,10.2165/00007256-199928040-00004,Measures to prevent cricket injuries: an overview
+Q09,TN-053,1,pool,10.52383/itfcoaching.v33i96.685,A Coaches Guide to Prevention and Care of Lower Extremity Injuries in Tennis Players
+Q09,CR-069,1,pool,W04,Cricket Fact Sheet (Smartplay)
+Q09,TN-012,0,pool,10.1177/23259671241241551,Epidemiology of Musculoskeletal Injuries in Tennis Players During the French Open Grand Slam Tournament From 2011 to 2022
+Q09,CR-052,1,pool,10.1007/s40279-018-0981-6,Injury Prevention Strategies for Adolescent Cricket Pace Bowlers
+Q09,TN-015,0,pool,10.1016/j.asmr.2023.100811,Lower-Extremity Injuries Predominate in American High School Tennis Players
+Q09,CR-070,0,pool,W05,Cricket – preventing injury
+Q09,CR-008,0,pool,10.1016/j.jsampl.2023.100050,Annual incidence and prevalence of injuries in elite male academy cricketers: A 4-year prospective cohort study
+Q09,TN-067,1,pool,W27,Tennis Fact Sheet (Smartplay)
+Q09,CR-007,0,pool,10.1186/s13102-025-01203-5,Assessment of sports injury knowledge and preventive practices among national-level professional cricket players in nepal: a cross-sectional study
+Q09,TN-058,0,pool,10.52383/itfcoaching.v29i83.49,Adolescent female tennis players: Injury prevalence and prevention
+Q09,CR-062,0,pool,W13,ECB Fast Bowling Match Directives
+Q09,TN-014,0,pool,10.2147/oajsm.s460907,Tennis Injuries Among German League Players: Investigating Patterns and Epidemiology of Acute and Chronic Injuries
+Q09,TN-070,1,pool,W20,Tennis Injury Prevention
+Q09,TN-068,1,pool,W23,Tennis – preventing injury
+Q09,TN-044,0,pool,10.1136/bjsports-2013-093196,The development of fatigue during match-play tennis
+Q09,CR-002,0,pool,10.1016/j.jsampl.2026.100151,Head injury and guideline awareness: A cross-sectional survey of Australian community cricket players
+Q09,CR-050,0,pool,10.1136/bmjsem-2019-000670,Medical-attention injuries in community cricket: a systematic review
+Q09,TN-010,0,pool,10.1002/msc.70190,Musculoskeletal Injury Patterns and Associations With Potentially Modifiable Factors Among Recreational Tennis Players: A Cross-Sectional Study
+Q09,TN-005,2,pool,10.1186/s13102-026-01571-6,Six-week effects of ankle bracing and taping on specific performance in tennis collegiate players: a randomized controlled trial
+Q09,CR-065,0,pool,W09,Concussion – ECB policy and guidance hub
+Q09,TN-016,0,pool,10.1177/2325967120973672,Acute Tennis Injuries in the Recreational Tennis Player
+Q09,CR-067,0,pool,W12,Concussion guidance for Coaches and Umpires
+Q09,CR-032,2,pool,MED:21809717,Posterior ankle impingement in fast bowlers in cricket
+Q09,TN-009,0,pool,10.26603/001c.147519,Musculoskeletal Injuries and Illness in Professional British Tennis Players: An Injury Surveillance Study
+Q09,TN-004,2,pool,10.17159/2078-516x/2026/v38i1a22949,"Injury characteristics, outcome, and return to play after ankle sprains and Achilles tendon ruptures in tennis"
+Q09,TN-075,1,pool,W33,Lobbing injury out of tennis: a review of the literature (MUARC Report 144)
+Q09,TN-007,0,pool,10.1111/sms.70064,Anterior Cruciate Ligament Injuries in Tennis: Injury Mechanism and Return to Sport Rates Following Injury
+Q09,TN-023,1,pool,10.1177/0363546512458259,Kinematics analysis of ankle inversion ligamentous sprain injuries in sports: five cases from televised tennis competitions
+Q09,TN-050,0,pool,10.1136/bjsm.2005.023184,"Tennis injuries: occurrence, aetiology, and prevention"
+Q09,TN-076,0,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q10,TN-053,0,pool,10.52383/itfcoaching.v33i96.685,A Coaches Guide to Prevention and Care of Lower Extremity Injuries in Tennis Players
+Q10,CR-052,2,pool,10.1007/s40279-018-0981-6,Injury Prevention Strategies for Adolescent Cricket Pace Bowlers
+Q10,CR-059,2,pool,10.2165/00007256-199928040-00004,Measures to prevent cricket injuries: an overview
+Q10,CR-014,1,pool,10.4102/sajp.v78i1.1756,Injury surveillance in community cricket: A new inning for South Africa
+Q10,CR-075,1,pool,W15,Cricket Australia Injury Report 2014
+Q10,CR-007,2,pool,10.1186/s13102-025-01203-5,Assessment of sports injury knowledge and preventive practices among national-level professional cricket players in nepal: a cross-sectional study
+Q10,CR-041,2,pool,10.7759/cureus.79869,Risk Factors and Successful Interventions for Cricket-Related Low Back Pain: An Updated Systematic Review
+Q10,CR-056,1,pool,10.1007/s40279-015-0383-y,Which Extrinsic and Intrinsic Factors are Associated with Non-Contact Injuries in Adult Cricket Fast Bowlers?
+Q10,CR-028,1,pool,10.2147/oajsm.s117497,Incidence and prevalence of elite male cricket injuries using updated consensus definitions
+Q10,TN-070,0,pool,W20,Tennis Injury Prevention
+Q10,CR-053,1,pool,10.1007/s40279-017-0778-z,Risk Factors for Non-Contact Injury in Adolescent Cricket Pace Bowlers: A Systematic Review
+Q10,CR-047,1,pool,10.11124/jbies-21-00120,Prevalence and incidence of injuries among female cricket players: a systematic review and meta-analysis
+Q10,CR-070,2,pool,W05,Cricket – preventing injury
+Q10,CR-069,2,pool,W04,Cricket Fact Sheet (Smartplay)
+Q10,CR-034,1,pool,10.1177/0363546509332430,Fast bowlers in cricket demonstrate up to 3- to 4-week delay between high workloads and increased risk of injury
+Q10,CR-008,1,pool,10.1016/j.jsampl.2023.100050,Annual incidence and prevalence of injuries in elite male academy cricketers: A 4-year prospective cohort study
+Q10,CR-019,2,pool,10.1016/j.jsams.2019.12.009,Exercise-based injury prevention for community-level adolescent cricket pace bowlers: A cluster-randomised controlled trial
+Q10,CR-043,1,pool,10.1186/s13102-023-00732-1,Intrinsic variables associated with low back pain and lumbar spine injury in fast bowlers in cricket: a systematic review
+Q10,CR-018,2,pool,10.1016/j.ptsp.2021.03.013,The uptake of the Nordic hamstring exercise programme as an injury prevention strategy in professional cricket in the United Kingdom and barriers to implementation
+Q10,TN-050,0,pool,10.1136/bjsm.2005.023184,"Tennis injuries: occurrence, aetiology, and prevention"
+Q10,CR-021,2,pool,10.1016/j.jsams.2020.06.014,Modifying bowling kinematics in cricket pace bowlers with exercise-based injury prevention: A cluster-randomised controlled trial
+Q10,CR-006,2,pool,10.4102/sajp.v82i2.2304,Shoulder pain in amateur fast bowlers: A case example illustrating opportunities to embed prevention in undergraduate physiotherapy education
+Q10,CR-023,1,pool,10.1016/j.jsams.2018.11.025,"Match injuries in Sri Lankan junior cricket: A prospective, longitudinal study"
+Q10,CR-050,1,pool,10.1136/bmjsem-2019-000670,Medical-attention injuries in community cricket: a systematic review
+Q10,CR-022,1,pool,10.1136/bmjsem-2019-000529,"Incidence and prevalence of lumbar stress fracture in English County Cricket fast bowlers, association with bowling workload and seasonal variation"
+Q10,TN-068,0,pool,W23,Tennis – preventing injury
+Q10,TN-060,0,pool,10.52383/itfcoaching.v27i78.87,The hidden injury. Updating awareness of the latest research of concussion in tennis
+Q10,CR-039,1,pool,10.1007/s12178-026-10029-8,Injuries in Cricket: A Review
+Q10,CR-055,1,pool,10.1136/bjsports-2016-096125,International consensus statement on injury surveillance in cricket: a 2016 update
+Q10,CR-057,1,pool,10.1016/j.ptsp.2011.01.002,Lumbar vertebral stress injuries in fast bowlers: a review of prevalence and risk factors
+Q10,TN-076,0,post_hoc_addition,10.1136/bjsports-2012-091175,Injury trend analysis from the US Open Tennis Championships between 1994 and 2009
+Q10,CR-037,2,assessor_search,10.1136/bjsm.26.4.273,Spondylolysis in fast bowlers: principles of prevention and a survey of awareness among cricket coaches
+Q10,CR-062,1,assessor_search,W13,ECB Fast Bowling Match Directives
+Q10,CR-063,1,assessor_search,W01,Australian Cricket Junior Bowling Guidelines
+Q10,CR-068,1,assessor_search,W02,Junior Pace Bowling Workload Guidelines

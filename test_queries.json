@@ -1,0 +1,85 @@
+{
+  "_comment": "Ten test queries taken from the approved project proposal. Each has a written information need (narrative) and graded relevance criteria, fixed BEFORE any system output was inspected. Grades: 2 = highly relevant, 1 = partially relevant, 0 = not relevant.",
+  "queries": [
+    {
+      "qid": "Q01", "sport": "Cricket", "topic": "Back & spine",
+      "query": "How can fast bowlers prevent lower-back injuries?",
+      "narrative": "The user wants information that helps prevent low back / lumbar injuries (e.g. lumbar stress fractures, spondylolysis) in cricket fast bowlers: risk factors, technique, workload limits, conditioning or prevention guidelines.",
+      "grade_2": "Cricket fast-bowling document whose main subject is lumbar/back injury AND that addresses prevention, risk factors, workload or technique (risk factors count because they inform prevention).",
+      "grade_1": "Cricket fast-bowling lumbar document focused mainly on diagnosis, imaging, management/rehabilitation or prevalence; or a general cricket/fast-bowler injury-prevention document that covers the back as one of several regions; or a non-cricket document on spondylolysis prevention in young athletes that mentions bowlers.",
+      "grade_0": "Anything not about back injury in cricket bowlers."
+    },
+    {
+      "qid": "Q02", "sport": "Tennis", "topic": "Elbow",
+      "query": "What are common causes of tennis elbow?",
+      "narrative": "The user wants to understand what causes tennis elbow (lateral epicondylitis / lateral elbow tendinopathy): overuse mechanism, technique and equipment factors, risk factors.",
+      "grade_2": "Document about tennis elbow / lateral epicondylitis that explains its causes, aetiology, mechanism or risk factors (including biomechanics of strokes).",
+      "grade_1": "Document about tennis elbow that is mainly about treatment, assessment or epidemiology with little on causes; or a tennis upper-limb overuse document that discusses the lateral elbow among other sites.",
+      "grade_0": "Not about tennis elbow / lateral elbow pain."
+    },
+    {
+      "qid": "Q03", "sport": "Cricket", "topic": "Shoulder",
+      "query": "What information is available about shoulder injury prevention in cricket?",
+      "narrative": "The user wants material on shoulder injuries in cricketers (bowling or throwing shoulder) that can inform prevention: risk factors, incidence, load, prevention or rehabilitation programmes.",
+      "grade_2": "Cricket document whose main subject is shoulder injury/pain AND addresses prevention, risk factors, load or return to play.",
+      "grade_1": "Cricket shoulder document mainly descriptive (incidence, case report, surgery) or a general cricket injury-prevention document that explicitly covers the shoulder; or a shoulder-injury-prevention document for another overhead sport (tennis) that names cricket.",
+      "grade_0": "Not about shoulder injury in cricket."
+    },
+    {
+      "qid": "Q04", "sport": "Tennis", "topic": "Junior / youth",
+      "query": "How can junior tennis players reduce injury risks?",
+      "narrative": "The user (player, parent or coach) wants information on injury risk and prevention in junior/adolescent tennis players: risk factors, training load, specialisation, prevention strategies.",
+      "grade_2": "Tennis document focused on junior/adolescent/youth players that addresses injury risk factors or prevention.",
+      "grade_1": "Junior tennis document mainly on injury epidemiology or imaging without prevention content; or a general (all-age) tennis injury-prevention document.",
+      "grade_0": "Not about injury in tennis (junior cricket documents are graded 0)."
+    },
+    {
+      "qid": "Q05", "sport": "Both", "topic": "Muscle injuries",
+      "query": "What resources discuss hamstring injury prevention?",
+      "narrative": "The user wants material on preventing hamstring injuries (e.g. Nordic hamstring exercise, risk factors) in cricket or tennis.",
+      "grade_2": "Document whose main subject is hamstring injury in cricket or tennis AND covers prevention or risk factors.",
+      "grade_1": "Hamstring document in cricket/tennis focused on incidence, imaging or return to play; or a general injury-prevention document that explicitly discusses hamstring/muscle strain prevention.",
+      "grade_0": "No meaningful hamstring content."
+    },
+    {
+      "qid": "Q06", "sport": "Cricket", "topic": "Workload",
+      "query": "What information is available about workload management in fast bowlers?",
+      "narrative": "The user wants information on managing bowling workload (overs, deliveries, acute:chronic ratios, rest days, match directives) to reduce injury in fast bowlers.",
+      "grade_2": "Cricket document whose main subject is bowling workload and injury risk, or a workload guideline/directive for fast bowlers.",
+      "grade_1": "Cricket fast-bowler document where workload is one of several factors discussed (e.g. lumbar stress fracture studies reporting workload, prevention reviews).",
+      "grade_0": "No meaningful content on bowling workload."
+    },
+    {
+      "qid": "Q07", "sport": "Tennis", "topic": "Shoulder rehabilitation",
+      "query": "What resources discuss recovery following tennis-related shoulder injuries?",
+      "narrative": "The user wants information about rehabilitation, return to play or recovery after shoulder injury in tennis players.",
+      "grade_2": "Tennis (or tennis-specific overhead) document that addresses rehabilitation, return-to-play or management of shoulder injury.",
+      "grade_1": "Tennis shoulder document mainly about risk factors, prevention or epidemiology; or a tennis return-to-play document not specific to the shoulder; or an overhead-athlete shoulder rehab document that includes tennis.",
+      "grade_0": "Not about shoulder injury in tennis or tennis return to play."
+    },
+    {
+      "qid": "Q08", "sport": "Tennis", "topic": "Overuse",
+      "query": "What are the common overuse injuries in tennis?",
+      "narrative": "The user wants an overview of overuse (chronic, repetitive-strain) injuries in tennis players: which sites and conditions are common.",
+      "grade_2": "Tennis document that describes the pattern/types of overuse or chronic injuries (epidemiology or clinical review), including reviews of tennis injuries in general that cover overuse.",
+      "grade_1": "Tennis document about one specific overuse condition (e.g. tennis elbow, stress fractures, shoulder overuse) or an injury surveillance study that only partly distinguishes overuse.",
+      "grade_0": "Not about tennis injuries, or only acute trauma."
+    },
+    {
+      "qid": "Q09", "sport": "Both", "topic": "Knee & ankle",
+      "query": "What guidance is available for ankle injury prevention?",
+      "narrative": "The user wants guidance on preventing ankle injuries (sprains, impingement, Achilles) in tennis or cricket.",
+      "grade_2": "Cricket or tennis document whose main subject is ankle injury AND covers prevention, risk factors, bracing/taping or return to play; or a prevention guide with substantial ankle content.",
+      "grade_1": "Ankle-focused cricket/tennis document without prevention content (mechanism, case series); or a general cricket/tennis injury-prevention guide that mentions ankle protection (footwear, sprains).",
+      "grade_0": "No meaningful ankle content."
+    },
+    {
+      "qid": "Q10", "sport": "Cricket", "topic": "General prevention",
+      "query": "What research examines injury prevention in cricket?",
+      "narrative": "The user wants research on preventing injuries in cricket: prevention trials and programmes, risk-factor studies that inform prevention, reviews of prevention measures.",
+      "grade_2": "Cricket document whose primary focus is injury prevention (intervention, programme, prevention strategies or a review of prevention measures).",
+      "grade_1": "Cricket document on injury risk factors, surveillance/epidemiology or guidelines that inform prevention without it being the primary focus.",
+      "grade_0": "Not about cricket injury."
+    }
+  ]
+}

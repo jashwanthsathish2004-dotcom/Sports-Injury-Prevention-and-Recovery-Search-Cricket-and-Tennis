@@ -1,0 +1,85 @@
+{
+ "k": 10,
+ "queries": 10,
+ "judged_pairs": 346,
+ "variants": {
+  "deployed": {
+   "label": "BM25 multi-field + synonyms (deployed)",
+   "p10": 0.74,
+   "p10_strict": 0.36,
+   "ndcg10": 0.6883,
+   "unjudged_in_top10": 0
+  },
+  "multifield_nosyn": {
+   "label": "BM25 multi-field, no synonyms",
+   "p10": 0.73,
+   "p10_strict": 0.38,
+   "ndcg10": 0.7036,
+   "unjudged_in_top10": 0
+  },
+  "content_only": {
+   "label": "BM25 single field (content), no synonyms",
+   "p10": 0.75,
+   "p10_strict": 0.32,
+   "ndcg10": 0.6634,
+   "unjudged_in_top10": 0
+  },
+  "deployed_sport_filter": {
+   "label": "Deployed + Sport filter (single-sport queries)",
+   "p10": 0.81,
+   "p10_strict": 0.37,
+   "ndcg10": 0.7218,
+   "unjudged_in_top10": 0
+  }
+ },
+ "comparisons": {
+  "deployed_vs_multifield_nosyn": {
+   "p10": {
+    "mean_difference": 0.01,
+    "wins": 1,
+    "ties": 9,
+    "losses": 0,
+    "p_value": 1
+   },
+   "ndcg10": {
+    "mean_difference": -0.0153,
+    "wins": 1,
+    "ties": 6,
+    "losses": 3,
+    "p_value": 0.625
+   }
+  },
+  "deployed_vs_content_only": {
+   "p10": {
+    "mean_difference": -0.01,
+    "wins": 5,
+    "ties": 1,
+    "losses": 4,
+    "p_value": 1
+   },
+   "ndcg10": {
+    "mean_difference": 0.0249,
+    "wins": 5,
+    "ties": 0,
+    "losses": 5,
+    "p_value": 0.6426
+   }
+  },
+  "deployed_vs_deployed_sport_filter": {
+   "p10": {
+    "mean_difference": -0.07,
+    "wins": 0,
+    "ties": 6,
+    "losses": 4,
+    "p_value": 0.125
+   },
+   "ndcg10": {
+    "mean_difference": -0.0336,
+    "wins": 0,
+    "ties": 6,
+    "losses": 4,
+    "p_value": 0.125
+   }
+  }
+ }
+}

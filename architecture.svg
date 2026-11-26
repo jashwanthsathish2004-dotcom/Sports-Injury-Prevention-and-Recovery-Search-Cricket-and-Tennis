@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86868b"/></marker>
+    <marker id="arrc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c25400"/></marker>
+    <style>
+      .h { font-weight: 700; fill: #1d1d1f; letter-spacing: -.02em; }
+      .t { fill: #1d1d1f; font-size: 17px; }
+      .s { fill: #6e6e73; font-size: 14px; }
+      .lane { fill: #0066cc; font-size: 13px; letter-spacing: .12em; font-weight: 600; }
+      .box { fill: #f5f5f7; stroke: #f5f5f7; stroke-width: 1.5; }
+      .key { fill: #e8f1fb; stroke: #0066cc; stroke-width: 2; }
+      .line { stroke: #86868b; stroke-width: 2; fill: none; }
+      .eval { stroke: #c25400; stroke-width: 2; fill: none; stroke-dasharray: 7 5; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <text x="60" y="62" class="h" font-size="32">Crease <tspan fill="#0066cc">&amp;</tspan> Court — system architecture</text>
+  <text x="60" y="92" class="s" font-size="16">Offline: build a verified collection and a BM25 index. Online: React UI → REST API → OpenSearch BM25 ranking.</text>
+
+  <!-- lanes -->
+  <text x="60" y="150" class="lane">OFFLINE · COLLECTION &amp; INDEXING</text>
+  <line x1="60" y1="160" x2="1540" y2="160" stroke="#e8e8ed"/>
+  <text x="60" y="540" class="lane">ONLINE · SEARCH</text>
+  <line x1="60" y1="550" x2="1540" y2="550" stroke="#e8e8ed"/>
+
+  <!-- sources -->
+  <rect x="60" y="185" width="300" height="300" rx="12" class="box"/>
+  <text x="80" y="220" class="h" font-size="20">Sources</text>
+  <text x="80" y="255" class="t">Europe PMC (peer-reviewed)</text>
+  <text x="80" y="277" class="s">25 logged searches · 627 candidates</text>
+  <text x="80" y="315" class="t">Crossref — ITF Coaching &amp;</text>
+  <text x="80" y="337" class="t">Sport Science Review</text>
+  <text x="80" y="375" class="t">Governing-body &amp; health pages</text>
+  <text x="80" y="397" class="s">ECB · ICC · Cricket Australia · LTA</text>
+  <text x="80" y="419" class="s">USTA · NHS · Healthdirect · SMA</text>
+  <text x="80" y="441" class="s">AAOS · Physiopedia · NSW Health</text>
+
+  <!-- collection scripts -->
+  <rect x="430" y="185" width="330" height="300" rx="12" class="box"/>
+  <text x="450" y="220" class="h" font-size="20">Collection pipeline</text>
+  <text x="450" y="255" class="t">1  Screen titles &amp; abstracts</text>
+  <text x="450" y="290" class="t">2  Verify: DOI registry, PubMed,</text>
+  <text x="470" y="312" class="t">live HTTP / headless browser</text>
+  <text x="450" y="347" class="t">3  Extract text (JATS XML,</text>
+  <text x="470" y="369" class="t">Readability, pdf.js)</text>
+  <text x="450" y="404" class="t">4  Label: rules + manual review</text>
+  <text x="450" y="439" class="s">dataset/scripts/*.mjs</text>
+
+  <!-- documents -->
+  <rect x="830" y="225" width="250" height="220" rx="12" class="box"/>
+  <text x="850" y="260" class="h" font-size="20">documents.json</text>
+  <text x="850" y="298" class="t">150 verified documents</text>
+  <text x="850" y="324" class="s">75 cricket · 76 tennis</text>
+  <text x="850" y="350" class="s">title · summary · content</text>
+  <text x="850" y="376" class="s">sport · injury · audience</text>
+  <text x="850" y="402" class="s">doc type · source URL · licence</text>
+
+  <!-- index build -->
+  <rect x="1150" y="225" width="390" height="220" rx="12" class="box"/>
+  <text x="1170" y="260" class="h" font-size="20">Index build</text>
+  <text x="1170" y="296" class="t">tokenise → lowercase → stop words</text>
+  <text x="1170" y="322" class="t">→ Porter stemming</text>
+  <text x="1170" y="358" class="s">bulk index into OpenSearch</text>
+  <text x="1170" y="384" class="s">indexing/build_index.mjs</text>
+  <text x="1170" y="410" class="s">indexing/index_config.mjs</text>
+
+  <path d="M360 335 H430" class="line" marker-end="url(#arr)"/>
+  <path d="M760 335 H830" class="line" marker-end="url(#arr)"/>
+  <path d="M1080 335 H1150" class="line" marker-end="url(#arr)"/>
+
+  <!-- online -->
+  <rect x="60" y="590" width="330" height="240" rx="12" class="box"/>
+  <text x="80" y="625" class="h" font-size="20">React web app</text>
+  <text x="80" y="660" class="t">Search bar · example queries</text>
+  <text x="80" y="690" class="t">Facet filters (sport, injury,</text>
+  <text x="80" y="712" class="t">audience, document type)</text>
+  <text x="80" y="742" class="t">Result cards · snippets · Save</text>
+  <text x="80" y="772" class="t">“Why this rank?” BM25 detail</text>
+  <text x="80" y="808" class="s">frontend/ (Vite + React 18)</text>
+
+  <rect x="470" y="590" width="330" height="240" rx="12" class="box"/>
+  <text x="490" y="625" class="h" font-size="20">REST API (Express)</text>
+  <text x="490" y="660" class="t">GET /api/search</text>
+  <text x="490" y="686" class="s">validate · build query · map results</text>
+  <text x="490" y="716" class="t">GET /api/facets · /api/stats</text>
+  <text x="490" y="742" class="t">GET /api/documents/:id</text>
+  <text x="490" y="772" class="s">400 empty query · 503 if index down</text>
+  <text x="490" y="808" class="s">backend/server.mjs, search_service.mjs</text>
+
+  <rect x="880" y="590" width="660" height="240" rx="12" class="key"/>
+  <text x="900" y="625" class="h" font-size="20">OpenSearch 2.18 (Lucene 9.12) — index sports_injury_docs</text>
+  <text x="900" y="664" class="t">Query analysis: question-word removal · synonyms · stemming</text>
+  <text x="900" y="694" class="t">BM25 scoring (k1 = 1.2, b = 0.75) on title ×3, summary ×2, content ×1</text>
+  <text x="900" y="720" class="s">multi_match best_fields, tie_breaker 0.3 → score per document</text>
+  <text x="900" y="752" class="t">post_filter: sport / injury / audience / type (no score change)</text>
+  <text x="900" y="782" class="t">sort by _score desc · highlight snippets · facet counts</text>
+  <text x="900" y="808" class="s">single shard → collection-wide IDF</text>
+
+  <path d="M390 690 H470" class="line" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <text x="398" y="680" class="s">JSON</text>
+  <path d="M800 710 H880" class="line" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <path d="M1345 445 V590" class="line" marker-end="url(#arr)"/>
+  <text x="1355" y="525" class="s">index</text>
+
+  <!-- evaluation -->
+  <rect x="880" y="470" width="0" height="0"/>
+  <path d="M1540 760 H1570 V875 H700 V830" class="eval" marker-end="url(#arrc)"/>
+  <text x="720" y="867" fill="#c25400" font-size="14">Evaluation: 10 test queries + 346 graded judgements → same query builder → P@10, nDCG@10 (evaluation/)</text>
+</svg>

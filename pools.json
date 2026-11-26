@@ -1,0 +1,1783 @@
+{
+ "pool_depth": 20,
+ "variants": [
+  "deployed",
+  "multifield_nosyn",
+  "content_only"
+ ],
+ "pools": {
+  "Q01": {
+   "query": "How can fast bowlers prevent lower-back injuries?",
+   "size": 40,
+   "added_by_metadata_only": 5,
+   "docs": [
+    "CR-075",
+    "CR-035",
+    "CR-028",
+    "TN-070",
+    "CR-072",
+    "CR-023",
+    "CR-037",
+    "CR-074",
+    "CR-022",
+    "CR-015",
+    "CR-041",
+    "CR-058",
+    "CR-068",
+    "CR-039",
+    "CR-034",
+    "CR-006",
+    "CR-057",
+    "CR-049",
+    "CR-019",
+    "CR-053",
+    "CR-036",
+    "CR-029",
+    "CR-021",
+    "CR-056",
+    "CR-004",
+    "CR-071",
+    "CR-032",
+    "CR-043",
+    "CR-016",
+    "CR-038",
+    "CR-040",
+    "CR-044",
+    "CR-008",
+    "CR-024",
+    "CR-033",
+    "CR-003",
+    "TN-053",
+    "CR-052",
+    "CR-063",
+    "CR-062"
+   ],
+   "pooled_by": {
+    "CR-043": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-052": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-049": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-029": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-044": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-033": [
+     "deployed",
+     "content_only",
+     "metadata"
+    ],
+    "CR-021": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "CR-053": [
+     "deployed"
+    ],
+    "CR-057": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "CR-019": [
+     "deployed"
+    ],
+    "CR-015": [
+     "deployed",
+     "metadata"
+    ],
+    "CR-058": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-022": [
+     "deployed",
+     "metadata"
+    ],
+    "CR-056": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-071": [
+     "deployed",
+     "metadata"
+    ],
+    "CR-037": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-024": [
+     "deployed",
+     "metadata"
+    ],
+    "CR-032": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-006": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-040": [
+     "deployed",
+     "content_only",
+     "metadata"
+    ],
+    "CR-038": [
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-053": [
+     "multifield_nosyn"
+    ],
+    "CR-016": [
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-035": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-062": [
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-070": [
+     "multifield_nosyn"
+    ],
+    "CR-036": [
+     "multifield_nosyn"
+    ],
+    "CR-034": [
+     "multifield_nosyn"
+    ],
+    "CR-072": [
+     "content_only",
+     "metadata"
+    ],
+    "CR-041": [
+     "content_only",
+     "metadata"
+    ],
+    "CR-075": [
+     "content_only"
+    ],
+    "CR-039": [
+     "content_only"
+    ],
+    "CR-028": [
+     "content_only"
+    ],
+    "CR-008": [
+     "content_only",
+     "metadata"
+    ],
+    "CR-023": [
+     "content_only"
+    ],
+    "CR-003": [
+     "metadata"
+    ],
+    "CR-004": [
+     "metadata"
+    ],
+    "CR-063": [
+     "metadata"
+    ],
+    "CR-068": [
+     "metadata"
+    ],
+    "CR-074": [
+     "metadata"
+    ]
+   }
+  },
+  "Q02": {
+   "query": "What are common causes of tennis elbow?",
+   "size": 33,
+   "added_by_metadata_only": 3,
+   "docs": [
+    "TN-040",
+    "TN-045",
+    "TN-014",
+    "TN-028",
+    "TN-052",
+    "TN-063",
+    "TN-068",
+    "TN-002",
+    "TN-074",
+    "TN-039",
+    "TN-065",
+    "TN-043",
+    "TN-029",
+    "TN-051",
+    "TN-036",
+    "TN-031",
+    "TN-069",
+    "TN-037",
+    "TN-064",
+    "TN-035",
+    "TN-038",
+    "TN-016",
+    "TN-071",
+    "TN-072",
+    "TN-066",
+    "TN-057",
+    "TN-042",
+    "TN-067",
+    "TN-048",
+    "TN-034",
+    "TN-020",
+    "TN-032",
+    "TN-026"
+   ],
+   "pooled_by": {
+    "TN-069": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-065": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-072": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-071": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-074": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-042": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-040": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-048": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-037": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-052": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-043": [
+     "deployed",
+     "metadata"
+    ],
+    "TN-028": [
+     "deployed",
+     "metadata"
+    ],
+    "TN-064": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-029": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-026": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-036": [
+     "deployed",
+     "metadata"
+    ],
+    "TN-045": [
+     "deployed"
+    ],
+    "TN-020": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-031": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-066": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-002": [
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-032": [
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-039": [
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-057": [
+     "multifield_nosyn"
+    ],
+    "TN-063": [
+     "content_only"
+    ],
+    "TN-067": [
+     "content_only"
+    ],
+    "TN-068": [
+     "content_only"
+    ],
+    "TN-034": [
+     "content_only"
+    ],
+    "TN-014": [
+     "content_only"
+    ],
+    "TN-016": [
+     "content_only"
+    ],
+    "TN-035": [
+     "metadata"
+    ],
+    "TN-038": [
+     "metadata"
+    ],
+    "TN-051": [
+     "metadata"
+    ]
+   }
+  },
+  "Q03": {
+   "query": "What information is available about shoulder injury prevention in cricket?",
+   "size": 30,
+   "added_by_metadata_only": 0,
+   "docs": [
+    "CR-073",
+    "CR-021",
+    "CR-042",
+    "TN-049",
+    "TN-011",
+    "CR-075",
+    "TN-050",
+    "CR-056",
+    "CR-071",
+    "CR-012",
+    "TN-036",
+    "TN-008",
+    "CR-070",
+    "CR-007",
+    "TN-034",
+    "CR-019",
+    "TN-070",
+    "CR-005",
+    "CR-039",
+    "CR-069",
+    "CR-006",
+    "CR-072",
+    "CR-018",
+    "CR-041",
+    "TN-068",
+    "CR-047",
+    "CR-043",
+    "CR-045",
+    "CR-059",
+    "CR-052"
+   ],
+   "pooled_by": {
+    "CR-045": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-070": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-006": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-005": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-049": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-052": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-059": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-008": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-073": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "CR-039": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-021": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-011": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-019": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-056": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-070": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-036": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-068": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-018": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-050": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-007": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-047": [
+     "content_only"
+    ],
+    "CR-069": [
+     "content_only"
+    ],
+    "CR-075": [
+     "content_only"
+    ],
+    "CR-072": [
+     "content_only"
+    ],
+    "CR-043": [
+     "content_only"
+    ],
+    "CR-012": [
+     "content_only"
+    ],
+    "TN-034": [
+     "content_only"
+    ],
+    "CR-042": [
+     "content_only",
+     "metadata"
+    ],
+    "CR-071": [
+     "content_only"
+    ],
+    "CR-041": [
+     "content_only"
+    ]
+   }
+  },
+  "Q04": {
+   "query": "How can junior tennis players reduce injury risks?",
+   "size": 41,
+   "added_by_metadata_only": 4,
+   "docs": [
+    "TN-019",
+    "TN-025",
+    "CR-063",
+    "CR-014",
+    "TN-055",
+    "TN-018",
+    "TN-016",
+    "TN-006",
+    "CR-024",
+    "TN-058",
+    "CR-003",
+    "TN-011",
+    "TN-035",
+    "TN-022",
+    "TN-068",
+    "CR-015",
+    "TN-008",
+    "TN-072",
+    "CR-052",
+    "TN-009",
+    "CR-027",
+    "CR-029",
+    "CR-019",
+    "TN-036",
+    "TN-032",
+    "TN-027",
+    "TN-030",
+    "TN-063",
+    "CR-053",
+    "TN-034",
+    "CR-040",
+    "CR-023",
+    "TN-044",
+    "TN-053",
+    "TN-002",
+    "TN-041",
+    "TN-015",
+    "TN-067",
+    "TN-056",
+    "CR-035",
+    "CR-068"
+   ],
+   "pooled_by": {
+    "TN-036": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-022": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-011": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-058": [
+     "deployed",
+     "metadata"
+    ],
+    "TN-056": [
+     "deployed",
+     "metadata"
+    ],
+    "CR-052": [
+     "deployed"
+    ],
+    "TN-030": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-015": [
+     "deployed"
+    ],
+    "CR-053": [
+     "deployed"
+    ],
+    "CR-035": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-025": [
+     "deployed",
+     "metadata"
+    ],
+    "TN-027": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-029": [
+     "deployed"
+    ],
+    "CR-014": [
+     "deployed"
+    ],
+    "CR-003": [
+     "deployed"
+    ],
+    "TN-019": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-041": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-008": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-016": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-019": [
+     "deployed"
+    ],
+    "CR-023": [
+     "multifield_nosyn"
+    ],
+    "TN-053": [
+     "multifield_nosyn"
+    ],
+    "TN-032": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-063": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-035": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-024": [
+     "multifield_nosyn"
+    ],
+    "TN-034": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-068": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-027": [
+     "multifield_nosyn"
+    ],
+    "TN-006": [
+     "multifield_nosyn"
+    ],
+    "TN-009": [
+     "content_only"
+    ],
+    "TN-015": [
+     "content_only",
+     "metadata"
+    ],
+    "CR-040": [
+     "content_only"
+    ],
+    "TN-018": [
+     "content_only"
+    ],
+    "TN-044": [
+     "content_only"
+    ],
+    "TN-002": [
+     "content_only"
+    ],
+    "TN-072": [
+     "content_only"
+    ],
+    "TN-055": [
+     "metadata"
+    ],
+    "TN-063": [
+     "metadata"
+    ],
+    "TN-067": [
+     "metadata"
+    ],
+    "TN-068": [
+     "metadata"
+    ]
+   }
+  },
+  "Q05": {
+   "query": "What resources discuss hamstring injury prevention?",
+   "size": 31,
+   "added_by_metadata_only": 3,
+   "docs": [
+    "TN-016",
+    "TN-024",
+    "CR-018",
+    "CR-052",
+    "TN-011",
+    "CR-025",
+    "CR-033",
+    "CR-059",
+    "CR-009",
+    "CR-027",
+    "CR-008",
+    "TN-050",
+    "CR-070",
+    "CR-019",
+    "CR-007",
+    "CR-006",
+    "CR-028",
+    "CR-074",
+    "TN-036",
+    "CR-075",
+    "TN-070",
+    "TN-053",
+    "TN-068",
+    "CR-051",
+    "TN-058",
+    "CR-001",
+    "CR-043",
+    "CR-054",
+    "CR-039",
+    "CR-021",
+    "CR-013"
+   ],
+   "pooled_by": {
+    "CR-018": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-027": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-013": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-001": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-052": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-070": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-070": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-019": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-039": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-068": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-050": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-059": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-051": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-053": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "CR-028": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-058": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-009": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-036": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-007": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-021": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-033": [
+     "content_only",
+     "metadata"
+    ],
+    "CR-008": [
+     "content_only",
+     "metadata"
+    ],
+    "CR-075": [
+     "content_only"
+    ],
+    "TN-016": [
+     "content_only",
+     "metadata"
+    ],
+    "TN-011": [
+     "content_only"
+    ],
+    "CR-074": [
+     "content_only"
+    ],
+    "CR-043": [
+     "content_only"
+    ],
+    "CR-006": [
+     "content_only"
+    ],
+    "CR-025": [
+     "metadata"
+    ],
+    "CR-054": [
+     "metadata"
+    ],
+    "TN-024": [
+     "metadata"
+    ]
+   }
+  },
+  "Q06": {
+   "query": "What information is available about workload management in fast bowlers?",
+   "size": 29,
+   "added_by_metadata_only": 0,
+   "docs": [
+    "CR-053",
+    "CR-031",
+    "CR-021",
+    "CR-029",
+    "CR-032",
+    "CR-003",
+    "CR-034",
+    "CR-075",
+    "CR-030",
+    "CR-039",
+    "CR-022",
+    "CR-026",
+    "CR-056",
+    "CR-015",
+    "CR-058",
+    "CR-048",
+    "CR-041",
+    "CR-049",
+    "CR-036",
+    "CR-052",
+    "CR-072",
+    "CR-019",
+    "CR-024",
+    "CR-028",
+    "CR-040",
+    "CR-071",
+    "CR-035",
+    "CR-044",
+    "CR-033"
+   ],
+   "pooled_by": {
+    "CR-052": [
+     "deployed"
+    ],
+    "CR-040": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-044": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-036": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-035": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-053": [
+     "deployed"
+    ],
+    "CR-031": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-032": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-022": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-049": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-024": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-026": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-033": [
+     "deployed"
+    ],
+    "CR-058": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-071": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-019": [
+     "deployed"
+    ],
+    "CR-021": [
+     "deployed"
+    ],
+    "CR-034": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-056": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-029": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-030": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-048": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-003": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-015": [
+     "multifield_nosyn"
+    ],
+    "CR-039": [
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-072": [
+     "content_only"
+    ],
+    "CR-041": [
+     "content_only"
+    ],
+    "CR-028": [
+     "content_only"
+    ],
+    "CR-075": [
+     "content_only"
+    ]
+   }
+  },
+  "Q07": {
+   "query": "What resources discuss recovery following tennis-related shoulder injuries?",
+   "size": 36,
+   "added_by_metadata_only": 4,
+   "docs": [
+    "TN-032",
+    "TN-033",
+    "CR-071",
+    "CR-041",
+    "TN-050",
+    "TN-011",
+    "CR-042",
+    "TN-012",
+    "TN-034",
+    "CR-005",
+    "TN-044",
+    "TN-031",
+    "TN-041",
+    "TN-014",
+    "TN-008",
+    "TN-002",
+    "TN-036",
+    "TN-038",
+    "TN-057",
+    "CR-012",
+    "TN-046",
+    "TN-039",
+    "TN-018",
+    "CR-040",
+    "TN-035",
+    "TN-007",
+    "TN-072",
+    "TN-074",
+    "TN-009",
+    "CR-045",
+    "TN-049",
+    "TN-047",
+    "TN-068",
+    "TN-051",
+    "CR-073",
+    "TN-010"
+   ],
+   "pooled_by": {
+    "TN-049": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "CR-042": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-007": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-011": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-031": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-005": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-012": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-073": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-008": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-035": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-045": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-036": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-010": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-050": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-041": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-057": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-009": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-041": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-047": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-032": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-033": [
+     "content_only"
+    ],
+    "TN-034": [
+     "content_only",
+     "metadata"
+    ],
+    "TN-014": [
+     "content_only"
+    ],
+    "TN-074": [
+     "content_only"
+    ],
+    "TN-068": [
+     "content_only"
+    ],
+    "TN-018": [
+     "content_only"
+    ],
+    "TN-012": [
+     "content_only"
+    ],
+    "TN-072": [
+     "content_only"
+    ],
+    "CR-071": [
+     "content_only"
+    ],
+    "TN-002": [
+     "content_only"
+    ],
+    "TN-044": [
+     "content_only"
+    ],
+    "CR-040": [
+     "content_only"
+    ],
+    "TN-038": [
+     "metadata"
+    ],
+    "TN-039": [
+     "metadata"
+    ],
+    "TN-046": [
+     "metadata"
+    ],
+    "TN-051": [
+     "metadata"
+    ]
+   }
+  },
+  "Q08": {
+   "query": "What are the common overuse injuries in tennis?",
+   "size": 26,
+   "added_by_metadata_only": 0,
+   "docs": [
+    "TN-009",
+    "TN-041",
+    "TN-032",
+    "TN-068",
+    "TN-030",
+    "TN-038",
+    "TN-074",
+    "TN-015",
+    "TN-006",
+    "TN-027",
+    "TN-075",
+    "TN-014",
+    "TN-018",
+    "TN-036",
+    "TN-070",
+    "CR-057",
+    "TN-029",
+    "TN-045",
+    "TN-019",
+    "TN-063",
+    "CR-035",
+    "TN-002",
+    "TN-016",
+    "CR-059",
+    "TN-011",
+    "TN-069"
+   ],
+   "pooled_by": {
+    "TN-038": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-032": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-019": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-045": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-069": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-030": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-036": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-029": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-006": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-074": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-015": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-027": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-059": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-035": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-070": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-068": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-002": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-016": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-057": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-041": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-075": [
+     "content_only"
+    ],
+    "TN-018": [
+     "content_only"
+    ],
+    "TN-063": [
+     "content_only"
+    ],
+    "TN-009": [
+     "content_only"
+    ],
+    "TN-014": [
+     "content_only"
+    ],
+    "TN-011": [
+     "content_only"
+    ]
+   }
+  },
+  "Q09": {
+   "query": "What guidance is available for ankle injury prevention?",
+   "size": 31,
+   "added_by_metadata_only": 3,
+   "docs": [
+    "TN-055",
+    "CR-059",
+    "TN-053",
+    "CR-069",
+    "TN-012",
+    "CR-052",
+    "TN-015",
+    "CR-070",
+    "CR-008",
+    "TN-067",
+    "CR-007",
+    "TN-058",
+    "CR-062",
+    "TN-014",
+    "TN-070",
+    "TN-068",
+    "TN-044",
+    "CR-002",
+    "CR-050",
+    "TN-010",
+    "TN-005",
+    "CR-065",
+    "TN-016",
+    "CR-067",
+    "CR-032",
+    "TN-009",
+    "TN-004",
+    "TN-075",
+    "TN-007",
+    "TN-023",
+    "TN-050"
+   ],
+   "pooled_by": {
+    "TN-023": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-055": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-032": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-004": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-005": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "CR-067": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-065": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-070": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-002": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-070": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-014": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-052": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-068": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-050": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-059": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-009": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-015": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only",
+     "metadata"
+    ],
+    "TN-053": [
+     "deployed",
+     "multifield_nosyn",
+     "metadata"
+    ],
+    "TN-010": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-058": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-050": [
+     "content_only"
+    ],
+    "CR-007": [
+     "content_only"
+    ],
+    "TN-016": [
+     "content_only",
+     "metadata"
+    ],
+    "TN-075": [
+     "content_only"
+    ],
+    "CR-062": [
+     "content_only"
+    ],
+    "TN-012": [
+     "content_only"
+    ],
+    "CR-069": [
+     "content_only"
+    ],
+    "TN-067": [
+     "content_only"
+    ],
+    "CR-008": [
+     "metadata"
+    ],
+    "TN-007": [
+     "metadata"
+    ],
+    "TN-044": [
+     "metadata"
+    ]
+   }
+  },
+  "Q10": {
+   "query": "What research examines injury prevention in cricket?",
+   "size": 30,
+   "added_by_metadata_only": 0,
+   "docs": [
+    "TN-053",
+    "CR-052",
+    "CR-059",
+    "CR-014",
+    "CR-075",
+    "CR-007",
+    "CR-041",
+    "CR-056",
+    "CR-028",
+    "TN-070",
+    "CR-053",
+    "CR-047",
+    "CR-070",
+    "CR-069",
+    "CR-034",
+    "CR-008",
+    "CR-019",
+    "CR-043",
+    "CR-018",
+    "TN-050",
+    "CR-021",
+    "CR-006",
+    "CR-023",
+    "CR-050",
+    "CR-022",
+    "TN-068",
+    "TN-060",
+    "CR-039",
+    "CR-055",
+    "CR-057"
+   ],
+   "pooled_by": {
+    "CR-070": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-059": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-060": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-052": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-007": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-039": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "TN-070": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-056": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-023": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-019": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-018": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-068": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-055": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-053": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "TN-050": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-053": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-057": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-021": [
+     "deployed",
+     "multifield_nosyn"
+    ],
+    "CR-034": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-047": [
+     "deployed",
+     "multifield_nosyn",
+     "content_only"
+    ],
+    "CR-041": [
+     "content_only"
+    ],
+    "CR-008": [
+     "content_only"
+    ],
+    "CR-006": [
+     "content_only"
+    ],
+    "CR-028": [
+     "content_only"
+    ],
+    "CR-014": [
+     "content_only"
+    ],
+    "CR-043": [
+     "content_only"
+    ],
+    "CR-050": [
+     "content_only"
+    ],
+    "CR-069": [
+     "content_only"
+    ],
+    "CR-022": [
+     "content_only"
+    ],
+    "CR-075": [
+     "content_only"
+    ]
+   }
+  }
+ }
+}

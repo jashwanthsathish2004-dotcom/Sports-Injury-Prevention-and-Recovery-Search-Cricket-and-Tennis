@@ -1,0 +1,11 @@
+qid,query,deployed_p10,deployed_p10_strict,deployed_ndcg10,multifield_nosyn_p10,multifield_nosyn_p10_strict,multifield_nosyn_ndcg10,content_only_p10,content_only_p10_strict,content_only_ndcg10,deployed_sport_filter_p10,deployed_sport_filter_p10_strict,deployed_sport_filter_ndcg10
+Q01,"How can fast bowlers prevent lower-back injuries?",0.9000,0.5000,0.6836,0.9000,0.7000,0.8362,0.8000,0.5000,0.7138,0.9000,0.5000,0.6836
+Q02,"What are common causes of tennis elbow?",1.0000,0.5000,0.7490,1.0000,0.6000,0.7833,0.9000,0.6000,0.7792,1.0000,0.5000,0.7490
+Q03,"What information is available about shoulder injury prevention in cricket?",0.7000,0.2000,0.7391,0.7000,0.2000,0.7391,0.9000,0.2000,0.8162,0.8000,0.2000,0.7821
+Q04,"How can junior tennis players reduce injury risks?",0.6000,0.5000,0.8134,0.6000,0.3000,0.6434,0.5000,0.3000,0.5377,0.9000,0.5000,0.9023
+Q05,"What resources discuss hamstring injury prevention?",0.5000,0.2000,0.9458,0.5000,0.2000,0.9458,0.6000,0.2000,0.8734,0.5000,0.2000,0.9458
+Q06,"What information is available about workload management in fast bowlers?",0.9000,0.6000,0.6582,0.8000,0.7000,0.7948,0.8000,0.3000,0.5270,0.9000,0.6000,0.6582
+Q07,"What resources discuss recovery following tennis-related shoulder injuries?",0.6000,0.0000,0.3221,0.6000,0.0000,0.3221,0.6000,0.2000,0.6628,0.7000,0.0000,0.4001
+Q08,"What are the common overuse injuries in tennis?",0.9000,0.3000,0.7078,0.9000,0.3000,0.7078,1.0000,0.3000,0.5834,0.9000,0.3000,0.7078
+Q09,"What guidance is available for ankle injury prevention?",0.5000,0.3000,0.5899,0.5000,0.3000,0.5899,0.4000,0.2000,0.4586,0.5000,0.3000,0.5899
+Q10,"What research examines injury prevention in cricket?",0.8000,0.5000,0.6739,0.8000,0.5000,0.6739,1.0000,0.4000,0.6817,1.0000,0.6000,0.7996
